@@ -15,7 +15,7 @@ First you need to Download and configure the dependencies.
 
 ## Installing libraries
  
-- `vcpkg.exe install boost-filesystem:x64-Windows boost-date-time:x64-windows boost-test:x64-windows boost-multi-index:x64-windows boost-crc:x64-windows`
+- `vcpkg.exe install boost-filesystem:x64-Windows boost-date-time:x64-windows boost-test:x64-windows boost-multi-index:x64-windows boost-crc:x64-windows boost-property-tree:x64-windows`
 - `chocolatey install winflexbison gnuwin32-coreutils.portable`
 
 # Building
