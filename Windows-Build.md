@@ -27,3 +27,7 @@ First you need to Download and configure the dependencies.
 1. In cmake configuration flags you should add the path to where you downloaded Z3 and LLVM e.g `-DLLVM_DIR=C:\\Deps\\llvm9d -DClang_DIR=C:\\Deps\\llvm9d -DZ3_DIR=C:\\Deps\\z3`
 1. You should also add the `-DBOOST_DLL_FILE` to the downloaded file, if you want to use yours, it should be available at `<VCPKG_ROOG>\buildtrees\boost-filesystem\x64-windows-rel\stage\lib` 
 1. On vcpkg-target-triples mark as `x64-windows`. If you know what you are doing you should be able to use any triplet you want.
+
+# Linux Build on Windows
+
+By using Windows [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) you can build and install ESBMC as if you were using an `Ubuntu`
