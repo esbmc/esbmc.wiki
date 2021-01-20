@@ -2,7 +2,7 @@ This page contains information about a simplified building process for ESBMC on 
 
 1) You can get the latest version using the following __git__ command: 
 
-`git clone https://github.com/esbmc/esbmc`.
+`git clone https://github.com/esbmc/esbmc`
 
 2) In order to install dependencies, the user needs to run the following command: 
 
