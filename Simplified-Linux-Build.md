@@ -20,15 +20,11 @@ and then extract it as
 
 `git clone https://github.com/boolector/boolector && cd boolector && git reset --hard 3.2.0 && ./contrib/setup-lingeling.sh && ./contrib/setup-btor2tools.sh && ./configure.sh --prefix $PWD/../boolector-release && cd build && make -j9 && make install`
 
-5) Obtain the current folder and files using: 
-
-`pwd && ls`
-
-6) Go to the ESBMC directory and configure CMake using the following command: 
+5) Go to the ESBMC directory and configure CMake using the following command: 
 
 `mkdir build && cd build && cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -GNinja -DClang_DIR=$PWD/../../clang -DLLVM_DIR=$PWD/../../clang -DBUILD_STATIC=On -DBoolector_DIR=$PWD/../../boolector`
 
-7) Finally, we can trigger the build process, by using the following command from the `build` directory: 
+6) Finally, we can trigger the build process, by using the following command from the `build` directory: 
 
 `cmake --build . && ninja install`
 
