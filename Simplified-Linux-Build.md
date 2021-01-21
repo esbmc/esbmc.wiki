@@ -12,9 +12,11 @@ This page contains information about a simplified building process for ESBMC on 
 
 `https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.0/clang+llvm-11.0.0-x86_64-linux-gnu-ubuntu-20.04.tar.xz` 
 
-and then extract it as 
+and then extract it one level up of the `esbmc` directory as 
 
 `tar xf clang+llvm-11.0.0-x86_64-linux-gnu-ubuntu-20.04.tar.xz && mv clang+llvm-11.0.0-x86_64-linux-gnu-ubuntu-20.04 clang`
+
+Note that you should visualize `clang` and `esbmc` directories when you type' ls'.
 
 4) Install the SMT solver Boolector as 
 
