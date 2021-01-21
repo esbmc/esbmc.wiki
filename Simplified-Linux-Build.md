@@ -8,7 +8,7 @@ This page contains information about a simplified building process for ESBMC on 
 
 `sudo apt-get update && sudo apt-get install gperf libgmp-dev cmake bison flex gcc-multilib linux-libc-dev libboost-all-dev ninja-build python3-setuptools libtinfo-dev build-essential`
 
-3) The user should download Clang 11 from 
+3) The user should download Clang 11 as follows:
 
 `wget https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.0/clang+llvm-11.0.0-x86_64-linux-gnu-ubuntu-20.04.tar.xz --no-check-certificate` 
 
