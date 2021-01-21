@@ -16,7 +16,7 @@ and then extract it one level up of the `esbmc` directory as
 
 `tar xf clang+llvm-11.0.0-x86_64-linux-gnu-ubuntu-20.04.tar.xz && mv clang+llvm-11.0.0-x86_64-linux-gnu-ubuntu-20.04 clang`
 
-**Note that you should visualize `esbmc` and `clang` directories when you type `ls`.
+**Note that you should visualize `esbmc` and `clang` directories when you type `ls`.**
 
 4) Install the SMT solver Boolector as 
 
