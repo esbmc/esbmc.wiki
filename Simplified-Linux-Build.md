@@ -22,7 +22,7 @@ Boolector:
 
 Z3:
 
-`wget https://github.com/Z3Prover/z3/releases/download/z3-4.8.9/z3-4.8.9-x64-ubuntu-16.04.zip --no-check-certificate && unzip z3-4.8.9-x64-ubuntu-16.04.zip && mv z3-4.8.9-x64-ubuntu-16.04/ z3`.
+`wget https://github.com/Z3Prover/z3/releases/download/z3-4.8.9/z3-4.8.9-x64-ubuntu-16.04.zip --no-check-certificate && unzip z3-4.8.9-x64-ubuntu-16.04.zip && mv z3-4.8.9-x64-ubuntu-16.04/ z3`
 
 **Note that you should visualize `clang` and `z3` directories when you type `ls` in the `home` directory.**
 
