@@ -18,7 +18,7 @@ and then extract it in the `home` directory as
 
 **Note that you should visualize `clang`, `boolector`, and `boolector-release` directories when you type `ls` in the `home` directory.**
 
-4) You can get the latest version using the following __git__ command: 
+4) You can get the latest ESBMC version using the following __git__ command: 
 
 `git clone https://github.com/esbmc/esbmc`
 
