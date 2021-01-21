@@ -33,9 +33,11 @@ Z3:
 5) Go to the ESBMC directory (using `cd esbmc`) and configure CMake either with Boolector or Z3 using the following command: 
 
 Boolector:
+
 `mkdir build && cd build && cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -GNinja -DClang_DIR=$PWD/../../clang -DLLVM_DIR=$PWD/../../clang -DBUILD_STATIC=On -DBoolector_DIR=$PWD/../../boolector-release -DCMAKE_INSTALL_PREFIX:PATH=$PWD/../../release`
 
 Z3:
+
 `mkdir build && cd build && cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -GNinja -DClang_DIR=$PWD/../../clang -DLLVM_DIR=$PWD/../../clang -DBUILD_STATIC=On -DZ3_DIR=$PWD/../z3 -DCMAKE_INSTALL_PREFIX:PATH=$PWD/../../release`
 
 6) Finally, we can trigger the build process, by using the following command from the `build` directory: 
