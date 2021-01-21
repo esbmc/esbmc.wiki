@@ -6,7 +6,7 @@ This page contains information about a simplified building process for ESBMC on 
 
 2) In order to install dependencies, the user needs to run the following command: 
 
-`sudo apt-get update && sudo apt-get install gperf libgmp-dev cmake bison flex gcc-multilib linux-libc-dev libboost-all-dev ninja-build python3-setuptools libtinfo-dev`
+`sudo apt-get update && sudo apt-get install gperf libgmp-dev cmake bison flex gcc-multilib linux-libc-dev libboost-all-dev ninja-build python3-setuptools libtinfo-dev build-essential`
 
 3) The user should download Clang 11 from 
 
@@ -22,7 +22,7 @@ and then extract it as
 
 5) Go to the ESBMC directory and configure CMake using the following command: 
 
-`mkdir build && cd build && cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -GNinja -DClang_DIR=$PWD/../../clang -DLLVM_DIR=$PWD/../../clang -DBUILD_STATIC=On -DBoolector_DIR=$PWD/../../boolector`
+`mkdir build && cd build && cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -GNinja -DClang_DIR=$PWD/../../clang -DLLVM_DIR=$PWD/../../clang -DBUILD_STATIC=On -DBoolector_DIR=$PWD/../../boolector-release -DCMAKE_INSTALL_PREFIX:PATH=$PWD/../../release`
 
 6) Finally, we can trigger the build process, by using the following command from the `build` directory: 
 
