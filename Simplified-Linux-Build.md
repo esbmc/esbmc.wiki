@@ -24,7 +24,7 @@ and then extract it one level up of the `esbmc` directory as
 
 **Note that you should visualize `esbmc`, `clang`, `boolector`, and `boolector-release` directories when you type `ls`.**
 
-5) Go to the ESBMC directory and configure CMake using the following command: 
+5) Go to the ESBMC directory (using `cd esbmc`) and configure CMake using the following command: 
 
 `mkdir build && cd build && cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -GNinja -DClang_DIR=$PWD/../../clang -DLLVM_DIR=$PWD/../../clang -DBUILD_STATIC=On -DBoolector_DIR=$PWD/../../boolector-release -DCMAKE_INSTALL_PREFIX:PATH=$PWD/../../release`
 
