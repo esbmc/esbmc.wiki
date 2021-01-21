@@ -16,7 +16,7 @@ and then extract it in the `home` directory as
 
 `git clone https://github.com/boolector/boolector && cd boolector && git reset --hard 3.2.0 && ./contrib/setup-lingeling.sh && ./contrib/setup-btor2tools.sh && ./configure.sh --prefix $PWD/../boolector-release && cd build && make -j9 && make install`
 
-**Note that you should visualize `clang`, `boolector`, and `boolector-release` directories when you type `ls`.**
+**Note that you should visualize `clang`, `boolector`, and `boolector-release` directories when you type `ls` in the `home` directory.**
 
 4) You can get the latest version using the following __git__ command: 
 
