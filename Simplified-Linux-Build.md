@@ -10,7 +10,7 @@ This page contains information about a simplified building process for ESBMC on 
 
 3) The user should download Clang 11 from 
 
-`https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.0/clang+llvm-11.0.0-x86_64-linux-gnu-ubuntu-20.04.tar.xz` 
+`wget https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.0/clang+llvm-11.0.0-x86_64-linux-gnu-ubuntu-20.04.tar.xz --no-check-certificate` 
 
 and then extract it one level up of the `esbmc` directory as 
 
