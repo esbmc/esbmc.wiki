@@ -49,3 +49,27 @@ fi
 
 exit 1
 ```
+
+## When ESBMC throws a message but exits normally
+
+This example would check if the output contains the statement `Unexpected side-effect statement`.
+It is using the `goto-functions-only` parameter which can be replaced.
+
+```bash
+#!/bin/bash
+esbmc main.i --goto-functions-only >esbmc_out.txt 2>&1
+grep 'Unexpected side-effect statement' esbmc_out.txt >/dev/null 2>&1
+```
+
+## When ESBMC fails but other tools find the result correctly
+
+In this example ESBMC output contains `VERIFICATION SUCCESFUL` and the other tool `Verification result: FALSE`. You can replace this at will
+
+```bash
+#!/bin/bash
+
+esbmc main.c >esbmc_out.txt 2>&1 &&\
+grep 'VERIFICATION SUCCESSFUL' esbmc_out.txt >/dev/null 2>&1 &&\
+~/CPAchecker-1.9-unix/scripts/cpa.sh -svcomp20 -heap 10000M -benchmark -timelimit '900 s' -stats -spec ~/tools/sv-benchmarks/c/properties/unreach-call.prp main.c >cpa_out.txt 2>&1 &&\
+grep 'Verification result: FALSE' cpa_out.txt >/dev/null 2>&1
+```
