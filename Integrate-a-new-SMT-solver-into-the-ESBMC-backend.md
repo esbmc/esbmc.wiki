@@ -22,3 +22,6 @@ https://github.com/esbmc/esbmc/blob/7f41ac14baf26ca32521781a9404105413dc61a4/src
 
 8) Update
 https://github.com/esbmc/esbmc/blob/7f41ac14baf26ca32521781a9404105413dc61a4/src/esbmc/esbmc_parseoptions.cpp#L1752
+
+9. Update:
+https://github.com/esbmc/esbmc/blob/7f41ac14baf26ca32521781a9404105413dc61a4/src/solvers/solver_config.h.in#L1
