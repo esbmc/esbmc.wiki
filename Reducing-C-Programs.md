@@ -69,7 +69,8 @@ In this example ESBMC output contains `VERIFICATION SUCCESFUL` and the other too
 #!/bin/bash
 
 esbmc main.c >esbmc_out.txt 2>&1 &&\
-grep 'VERIFICATION SUCCESSFUL' esbmc_out.txt >/dev/null 2>&1 &&\
+grep 'VERIFICATION SUCCESSFUL' esbmc_out.txt >/dev/null 2>&1
+
 ~/CPAchecker-1.9-unix/scripts/cpa.sh -svcomp20 -heap 10000M -benchmark -timelimit '900 s' -stats -spec ~/tools/sv-benchmarks/c/properties/unreach-call.prp main.c >cpa_out.txt 2>&1 &&\
 grep 'Verification result: FALSE' cpa_out.txt >/dev/null 2>&1
 ```
