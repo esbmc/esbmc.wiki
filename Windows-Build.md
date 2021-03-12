@@ -10,7 +10,7 @@ First you need to Download and configure the dependencies.
 - [Chocolatey](https://chocolatey.org/)
 - [vcpkg](https://github.com/microsoft/vcpkg). Follow the instructions and integrate it to your system if you want to use Visual Studio or if you want to use CMake directly get the toolchain command (vcpkg docs).
 - [Z3](https://github.com/Z3Prover/z3/releases)
-- Prebuilt LLVM 9. You can manually compile it or use [this](https://www.dropbox.com/s/0b6tw7uo5dx5p5h/llvm9d-win.zip?dl=0)
+- Prebuilt LLVM 11. You can manually compile it or use [this](https://www.dropbox.com/s/z1gyschfa46yj6e/clang.zip?dl=1)
 - Boost filesystem dll. You can extract one from vcpkg (after the next step) or use [this](https://www.dropbox.com/s/n6846t9q9wxmzvi/boost-dll.zip?dl=0)
 
 ## Installing libraries
