@@ -25,3 +25,5 @@ https://github.com/esbmc/esbmc/blob/7f41ac14baf26ca32521781a9404105413dc61a4/src
 
 9. Update:
 https://github.com/esbmc/esbmc/blob/7f41ac14baf26ca32521781a9404105413dc61a4/src/solvers/solver_config.h.in#L1
+
+10. Integrate the solver into the CI: [Build](https://github.com/esbmc/esbmc/blob/master/.github/workflows/build.yml) and [Release](https://github.com/esbmc/esbmc/blob/master/.github/workflows/release.yml)
