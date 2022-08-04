@@ -24,7 +24,7 @@ Introduction
 
 ### New front-end for C++11
 
-Description.
+See wiki page [_Clang Based Frontend for Cpp_](https://github.com/esbmc/esbmc/wiki/Clang-Based-Frontend-for-Cpp)
 
 ### Move on to `irep2`
 
