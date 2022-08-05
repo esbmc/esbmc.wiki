@@ -39,4 +39,4 @@ TODOs (from high to low priority):
 1. Add support for string (Milestone 3: benchmark to be used `regression/esbmc-cpp/string`)
 2. Fix PARSING ERRORs in opertional model
 3. Add support for stream (Milestone 4: benchmark to be used `regression/esbmc-cpp/stream`)
-4. If still have time, add support for inheritance  (Milestone 6: `regression/esbmc-cpp/inheritance`)
+4. If still have time, add support for inheritance  (Milestone 6: benchmark to be used `regression/esbmc-cpp/inheritance`)
