@@ -1,4 +1,4 @@
-Operational models play an important role in both C and C++ verification. This page aims to help the developers to understand the build and usage of C operaitonal models.
+Operational models play an important role in both C and C++ verification. This page aims to help the developers to understand the build and usage of C Operational models.
 
 # Build process: 
 ![c2goto drawio](https://user-images.githubusercontent.com/32592800/187096399-233971b6-ed34-4c5f-8f62-9bc6d751831b.png)
