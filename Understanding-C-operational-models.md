@@ -28,7 +28,7 @@ in order for `esbmc` to be able to reason about programs using library functions
 For this purpose, `final()` links the operational models to the translations of the given sources:
 either a pre-compiled version if the translation parameters match (e.g., `--32 --floatbv`),
 or, as a fallback if no matching pre-compiled version has been bundled,
-the bundled sources of the operational models are extracted to a binary directory and translated using the Clang frontend.
+the bundled sources of the operational models are extracted to a directory and translated using the Clang frontend.
 
 [WIP]:
 **Q: Explain how C operational models are added to the context? (see relevant code snippets below)**
