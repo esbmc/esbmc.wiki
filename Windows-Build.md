@@ -36,7 +36,7 @@ By using Windows [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win1
 
 Windows prebuilt releases do not ship with all the requirements for ESBMC to use. We need to manually compile it.
 
-The building process was shamelessly from Zig repository: https://github.com/ziglang/zig/wiki/How-to-build-LLVM,-libclang,-and-liblld-from-source#windows
+The building process was shamelessly taken from Zig repository: https://github.com/ziglang/zig/wiki/How-to-build-LLVM,-libclang,-and-liblld-from-source#windows
 
 ### Setup
 
