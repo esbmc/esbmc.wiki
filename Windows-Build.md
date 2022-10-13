@@ -40,7 +40,7 @@ The building process was shamelessly taken from Zig repository: https://github.c
 
 Install [CMake](https://cmake.org/), version 3.17 or newer.
 
-[Download llvm, clang, and lld](http://releases.llvm.org/download.html#14.0.0) The downloads from llvm lead to the github release pages, where the source's will be listed as : `llvm-14.X.X.src.tar.xz`, `clang-14.X.X.src.tar.xz`. Unzip each to their own directory. Ensure no directories have spaces in them. For example:
+[Download llvm, and clang](http://releases.llvm.org/download.html#14.0.0) The downloads from llvm lead to the github release pages, where the source's will be listed as : `llvm-14.X.X.src.tar.xz`, `clang-14.X.X.src.tar.xz`. Unzip each to their own directory. Ensure no directories have spaces in them. For example:
 
  * `C:\Users\Andy\llvm-14.0.6.src`
  * `C:\Users\Andy\clang-14.0.6.src`
