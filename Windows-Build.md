@@ -10,8 +10,8 @@ First you need to Download and configure the dependencies.
 - [Chocolatey](https://chocolatey.org/)
 - [vcpkg](https://github.com/microsoft/vcpkg). Follow the instructions and integrate it to your system if you want to use Visual Studio or if you want to use CMake directly get the toolchain command (vcpkg docs).
 - [Z3](https://github.com/Z3Prover/z3/releases)
-- Prebuilt LLVM 11. You can manually compile it or use [this](https://www.dropbox.com/s/z1gyschfa46yj6e/clang.zip?dl=1)
-- Boost filesystem dll. You can extract one from vcpkg (after the next step) or use [this](https://www.dropbox.com/s/n6846t9q9wxmzvi/boost-dll.zip?dl=0)
+- Prebuilt LLVM. You can manually compile it (instructions bellow) or use [this](https://www.dropbox.com/s/z1gyschfa46yj6e/clang.zip?dl=1). Note that the official releases won't come with the needed CMake modules. 
+
 
 ## Installing libraries
  
@@ -34,25 +34,23 @@ By using Windows [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win1
 
 ## Building LLVM From source
 
-Windows prebuilt releases do not ship with all the requirements for ESBMC to use. We need to manually compile it.
-
 The building process was shamelessly taken from Zig repository: https://github.com/ziglang/zig/wiki/How-to-build-LLVM,-libclang,-and-liblld-from-source#windows
 
 ### Setup
 
 Install [CMake](https://cmake.org/), version 3.17 or newer.
 
-[Download llvm, clang, and lld](http://releases.llvm.org/download.html#14.0.0) The downloads from llvm lead to the github release pages, where the source's will be listed as : `llvm-14.X.X.src.tar.xz`, `clang-14.X.X.src.tar.xz`, `lld-14.X.X.src.tar.xz`. Unzip each to their own directory. Ensure no directories have spaces in them. For example:
+[Download llvm, clang, and lld](http://releases.llvm.org/download.html#14.0.0) The downloads from llvm lead to the github release pages, where the source's will be listed as : `llvm-14.X.X.src.tar.xz`, `clang-14.X.X.src.tar.xz`. Unzip each to their own directory. Ensure no directories have spaces in them. For example:
 
  * `C:\Users\Andy\llvm-14.0.6.src`
  * `C:\Users\Andy\clang-14.0.6.src`
- * `C:\Users\Andy\lld-14.0.6.src`
 
 Install [Build Tools for Visual Studio 2019](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019). Be sure to select "C++ build tools" when prompted.
  * You **must** additionally check the optional component labeled **C++ ATL for v142 build tools**. As this won't be supplied by a default installation of Visual Studio.
  * Full list of supported MSVC versions:
    - 2017 (version 15.8)
    - 2019 (version 16)
+   - 2022 (version 17)
 
 Install [Python 3.9.4](https://www.python.org). Tick the box to add python to your PATH environment variable.
 
@@ -144,20 +142,6 @@ cmake ../llvm \
 ninja install
 ```
 
-#### Note for macOS aarch64 (M1/M2)
-
-When building the Zig compiler using this build of LLVM on aarch64, you may run into [this error](https://github.com/ziglang/zig/issues/12934) when building stage3, which is caused by a temporary limitation in the Zig Macho-O linker:
-
-```
-[100%] Building stage3
-MachO Flush... error(link): jump too big to encode as i28 displacement value
-error(link):   (target - source) = displacement => 0x108c92b4c - 0x100003380 = 0x8c8f7cc
-error(link):   TODO implement branch islands to extend jump distance for arm64
-```
-
-If you hit this error, you can try building the compiler with [zig-bootstrap](https://github.com/ziglang/zig-bootstrap) instead as a temporary workaround until branch islands are implemented. Adding branch islands to the linker is planned and the progress is tracked in [issue #9764](https://github.com/ziglang/zig/issues/9764).
-
-
 ### Debug
 
 This is occasionally needed when debugging Zig's LLVM backend.
@@ -177,14 +161,6 @@ cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/local/llvm15-debug -DCMAKE_PREFIX_PATH=$HO
 ninja install
 cd ../..
 
-# LLD
-cd lld
-mkdir build-debug
-cd build-debug
-cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/local/llvm15-debug -DCMAKE_PREFIX_PATH=$HOME/local/llvm15-debug -DCMAKE_BUILD_TYPE=Release  -G Ninja -DLLVM_PARALLEL_LINK_JOBS=1 -DCMAKE_CXX_STANDARD=17
-ninja install
-cd ../..
-
 # Clang
 cd clang
 mkdir build-debug
@@ -193,7 +169,3 @@ cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/local/llvm15-debug -DCMAKE_PREFIX_PATH=$HO
 ninja install
 cd ../..
 ```
-
-Then add to your Zig CMake line that you got from the README.md:
-`-DCMAKE_PREFIX_PATH=$HOME/local/llvm15-debug` or `-DCMAKE_PREFIX_PATH=$HOME/local/llvm15-release`
-depending on whether you want Debug or Release LLVM.
