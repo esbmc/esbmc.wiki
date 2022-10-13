@@ -1,6 +1,6 @@
 This page contains info on building ESBMC on Windows, for other OS's use the [BUILDING.md](https://github.com/esbmc/esbmc/blob/master/BUILDING.md) document.
 
-# Preliminaries
+# Common Build
 
 First you need to Download and configure the dependencies.
 
@@ -12,13 +12,12 @@ First you need to Download and configure the dependencies.
 - [Z3](https://github.com/Z3Prover/z3/releases)
 - Prebuilt LLVM. You can manually compile it (instructions bellow) or use [this](https://www.dropbox.com/s/z1gyschfa46yj6e/clang.zip?dl=1). Note that the official releases won't come with the needed CMake modules. 
 
-
-## Installing libraries
+### Installing libraries
  
 - `vcpkg.exe install boost-filesystem:x64-Windows boost-date-time:x64-windows boost-test:x64-windows boost-multi-index:x64-windows boost-crc:x64-windows boost-property-tree:x64-windows boost-uuid:x64-windows`
 - `chocolatey install winflexbison gnuwin32-coreutils.portable`
 
-# Building
+### Building
 
 1. Open Visual Studio and import the CMake project.
 1. Open CMake configuration window
@@ -28,11 +27,11 @@ First you need to Download and configure the dependencies.
 1. You should also add the `-DBOOST_DLL_FILE` to the downloaded file, if you want to use yours, it should be available at `<VCPKG_ROOG>\buildtrees\boost-filesystem\x64-windows-rel\stage\lib` 
 1. On vcpkg-target-triples mark as `x64-windows`. If you know what you are doing you should be able to use any triplet you want.
 
-# Linux Build on Windows
+### Linux Build on Windows
 
 By using Windows [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) you can build and install ESBMC as if you were using an `Ubuntu`.
 
-## Building LLVM From source
+# Building LLVM From source
 
 The building process was shamelessly taken from Zig repository: https://github.com/ziglang/zig/wiki/How-to-build-LLVM,-libclang,-and-liblld-from-source#windows
 
@@ -115,7 +114,7 @@ msbuild /m INSTALL.vcxproj
 
 This guide will get you both a Debug build of LLVM, and/or a Release build of LLVM.
 It intentionally does not require privileged access, using a prefix inside your home
-directory instead of a global installation.
+directory instead of a global installation. This might be useful for doing MinGW builds!
 
 ### Release
 
