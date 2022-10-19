@@ -13,4 +13,4 @@ The script will print an analysis of the runs and exit.
 Usually, it is just a matter of putting all the files into a folder called `esbmc`. Note that:
 
 1. If you zip from macos, be sure that the archive does not contain the `__MACOSX__` folder
-2. The `esbmc` folder should be parte of the archive
+2. The `esbmc` folder should be part of the archive
