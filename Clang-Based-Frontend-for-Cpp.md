@@ -4,6 +4,7 @@ ESBMC v7 supports the following C++ features:
 - new and delete operators
 - constructors and destructors
 - lvalue reference
+- temporary
 - inheritance 
 - Polymorphism (not fully supported, e.g. diamond problem)
 
