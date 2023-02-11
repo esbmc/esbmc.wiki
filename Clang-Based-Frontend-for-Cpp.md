@@ -27,35 +27,6 @@ To generate stats about passes:
 egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 1 | rev | sort | uniq -c
 ```
 
-## 04 Aug 2022 - Passing rate: 23/367 esbmc-cpp/cpp
-
-The corresponding CI job can be found here: https://github.com/kunjsong01/esbmc/actions/runs/2798993124
-
-Error signatures:
-```
-   3 ERROR
-   2 ERROR: Can't resolve type symbol maintag-mycontainer at symbol squashing time
-   1 ERROR: Can't resolve type symbol maintag-mypair at symbol squashing time
-   1 ERROR: Can't resolve type symbol maintag-mysequence at symbol squashing time
-   3 ERROR: ERROR: PARSING ERROR
-   5 ERROR: Message from unrecognized k-induction child process
- 182 ERROR: PARSING ERROR
- 161 ERROR: inheritance is not supported in get_struct_union_class_methods
-```
-Passes:
-```
-egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 1 | rev | sort | uniq -c
-   8 VERIFICATION FAILED
-  15 VERIFICATION SUCCESSFUL
-```
-
-TODOs (from high to low priority):
-1. Add support for string (Milestone 3: benchmark to be used `regression/esbmc-cpp/string`)
-2. Fix PARSING ERRORs in opertional model
-3. Add support for stream (Milestone 4: benchmark to be used `regression/esbmc-cpp/stream`)
-4. If still have time, add support for inheritance  (Milestone 6: benchmark to be used `regression/esbmc-cpp/inheritance`)
-
-
 # 02/02/2023:
 esbmc-cpp/inheritance_bringup: passing rate 31/39
 ```
@@ -64,3 +35,27 @@ esbmc-cpp/inheritance_bringup: passing rate 31/39
    2 ERROR: unexpected function argument: member
 ```
 raw logs can be downloaded here: https://github.com/kunjsong01/esbmc/actions/runs/4068943319
+
+# 02/11/2023:
+esbmc-cpp/cpp: passing rate 23/362
+```
+benchmark-logs> egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 1 | rev | sort | uniq -c
+   7 VERIFICATION FAILED
+  16 VERIFICATION SUCCESSFUL
+```
+```
+benchmark-logs> egrep "Assertion|ERROR" * -rn | egrep -v "//" | egrep "ERROR.*" -o | sort | uniq -c
+   3 ERROR
+   1 ERROR: CONVERSION ERROR
+   2 ERROR: Can't resolve type symbol maintag-mycontainer at symbol squashing time
+   1 ERROR: Can't resolve type symbol maintag-mypair at symbol squashing time
+   1 ERROR: Can't resolve type symbol maintag-mysequence at symbol squashing time
+   1 ERROR: Declaration has an empty name:
+   1 ERROR: ERROR: ERROR: PARSING ERROR
+   3 ERROR: ERROR: PARSING ERROR
+   5 ERROR: Message from unrecognized k-induction child process
+ 179 ERROR: PARSING ERROR
+   1 ERROR: Unrecognized clang builtin type <bound member function type>
+   3 ERROR: unexpected function argument: member
+   1 ERRORPARSING ERROR
+```
