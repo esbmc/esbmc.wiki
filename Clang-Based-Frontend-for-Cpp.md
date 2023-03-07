@@ -36,7 +36,7 @@ esbmc-cpp/inheritance_bringup: passing rate 31/39
 ```
 raw logs can be downloaded here: https://github.com/kunjsong01/esbmc/actions/runs/4068943319
 
-# 02/11/2023:
+# 11/02/2023:
 esbmc-cpp/cpp: passing rate 23/362
 ```
 benchmark-logs> egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 1 | rev | sort | uniq -c
@@ -59,3 +59,6 @@ benchmark-logs> egrep "Assertion|ERROR" * -rn | egrep -v "//" | egrep "ERROR.*" 
    3 ERROR: unexpected function argument: member
    1 ERRORPARSING ERROR
 ```
+# 07/03/2023:
+Test suite `esbmc-cpp/inheritance_bringup` : 15/15, 100% passing
+Test suite `esbmc-cpp/polymorphism_bringup` : 12/36, 33% passing
