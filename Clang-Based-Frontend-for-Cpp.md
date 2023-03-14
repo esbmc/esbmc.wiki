@@ -60,5 +60,9 @@ benchmark-logs> egrep "Assertion|ERROR" * -rn | egrep -v "//" | egrep "ERROR.*" 
    1 ERRORPARSING ERROR
 ```
 # 07/03/2023:
-- Test suite `esbmc-cpp/inheritance_bringup` : 15/15, 100% passing
+- Test suite `esbmc-cpp/inheritance_bringup` : 13/15, 86.7% passing
 - Test suite `esbmc-cpp/polymorphism_bringup` : 12/36, 33% passing
+
+# 14/03/2023:
+- Test suite `esbmc-cpp/inheritance_bringup` : 13/15, 86.7% passing
+- Test suite `esbmc-cpp/polymorphism_bringup` : 38/45, 84.4% passing
