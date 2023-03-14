@@ -5,12 +5,16 @@ ESBMC v7 supports the following C++ features:
 - constructors and destructors
 - lvalue reference
 - (rvalue) temporary
-- inheritance 
-- Polymorphism (not fully supported, e.g. diamond problem)
+- inheritance
+- Polymorphism:
+   * [x] single-level polymorhism
+   * [x] multi-level polymorhism
+   * [x] pure virtual method
+   * [x] virtual inheritance (the diamond problem)
+   * [ ] virtual destructor
 
 # Features WIP:
-- adding virtual table to support inheritance and polymorphism (This is the current blocking issue)
-- adding support for strings & streams
+- start to fix our OMs for STL libraries
 
 # Development Tracking: 
 The new clang-based frontend is under development. We are currently working to pass the benchmark `regression/esbmc-cpp/cpp` which contains 367 test cases. Please see benchmark stats in each subsection. 
