@@ -16,6 +16,14 @@ ESBMC v7 supports the following C++ features:
 # Features WIP:
 - start to fix our OMs for STL libraries
 
+# Bug Backlog:
+- Bugs relating to new-delete dynamic alloc: 
+  * [dangling pointer] https://github.com/esbmc/esbmc/issues/894 
+  * [Segfault] https://github.com/esbmc/esbmc/issues/924 
+  * [formalisation dynamic alloc] https://github.com/esbmc/esbmc/issues/825
+- Bugs relating to OMs:
+  * [String OM] https://github.com/esbmc/esbmc/issues/832
+
 # Development Tracking: 
 The new clang-based frontend is under development. We are currently working to pass the benchmark `regression/esbmc-cpp/cpp` which contains 367 test cases. Please see benchmark stats in each subsection. 
 
