@@ -39,8 +39,23 @@ To generate stats about passes:
 egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 1 | rev | sort | uniq -c
 ```
 
-# 11/02/2023:
-esbmc-cpp/cpp: passing rate 23/362
+# Summary of Pass Rate in Each Test Suite: 
+| Test Suite | Pass Rate | Date | Remarks |
+| --- | --- | --- | --- |
+| `cpp` | 23/362, 6.3% | 11/02/2023 | low pass rate due to TCs using mixed groups of OMs. We focus on fixing one group of OM each time |
+| `inheritance_bringup`  | 13/15, 86.7% | 14/03/2023 | last two failures to fix, seems to be ctor problem, not related inheritance |
+| `polymorphism_bringup` | 38/45, 84.4% | 14/03/2023 | last few failures to fix, seems to be ctor problem, not related polymorphism |
+| `stream` | 1/65, 1.5% | 17/03/2023 | just Parse ERRORs to be fixed |
+|`string` | 0/233, 0% | 17/03/2023 | just Parse ERRORs to be fixed |
+
+
+# Error signatures tracking for esbmc-cpp/cpp:
+Since we've added the support for most of the key features, most, if not all, errors are of the type `PARSE ERRORS` in our OMs for STL test suites. There's no need to track parse errors for those test suites. See section `Summary of Pass Rate in Each Test Suite` for the most up-to-date pass rate. 
+
+But for `cpp` test suite, it contain TCs using a mixture of OMS and *might* contains some more advanced language structs. Hence, we just track the error signatures in `cpp` suite in this section. 
+
+## 11/02/2023:
+Pass rate: 23/362
 ```
 benchmark-logs> egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 1 | rev | sort | uniq -c
    7 VERIFICATION FAILED
@@ -62,10 +77,22 @@ benchmark-logs> egrep "Assertion|ERROR" * -rn | egrep -v "//" | egrep "ERROR.*" 
    3 ERROR: unexpected function argument: member
    1 ERRORPARSING ERROR
 ```
-# 07/03/2023:
-- Test suite `esbmc-cpp/inheritance_bringup` : 13/15, 86.7% passing
-- Test suite `esbmc-cpp/polymorphism_bringup` : 12/36, 33% passing
 
-# 14/03/2023:
-- Test suite `esbmc-cpp/inheritance_bringup` : 13/15, 86.7% passing
-- Test suite `esbmc-cpp/polymorphism_bringup` : 38/45, 84.4% passing
+## 17/03/2023: 
+Pass rate: 235362
+```
+benchmark-logs-cpp$ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 1 | rev | sort | uniq -c
+      7 VERIFICATION FAILED
+     18 VERIFICATION SUCCESSFUL
+```
+```
+benchmark-logs-cpp$ egrep "Assertion|ERROR" * -rn | egrep -v "//" | cut -d':' -f3- | sort | uniq -c
+      2 ERROR: Can't resolve type symbol maintag-mycontainer at symbol squashing time
+      1 ERROR: Can't resolve type symbol maintag-mypair at symbol squashing time
+      1 ERROR: Can't resolve type symbol maintag-mysequence at symbol squashing time
+      2 ERROR: ERROR: PARSING ERROR
+      5 ERROR: Message from unrecognized k-induction child process
+    184 ERROR: PARSING ERROR
+      1 ERROR: unexpected function argument: member
+      2 PARSING ERROR
+```
