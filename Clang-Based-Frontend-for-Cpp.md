@@ -42,7 +42,7 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 # Summary of Pass Rate in Each Test Suite: 
 | Test Suite | Pass Rate | Date | Remarks |
 | --- | --- | --- | --- |
-| `cpp` | 23/362, 6.3% | 11/02/2023 | low pass rate due to TCs using mixed groups of OMs. We focus on fixing one group of OM each time |
+| `cpp` | 25/362, 7% | 11/02/2023 | low pass rate due to TCs using mixed groups of OMs. We focus on fixing one group of OM each time. See next section for error signature stats |
 | `inheritance_bringup`  | 13/15, 86.7% | 14/03/2023 | last two failures to fix, seems to be ctor problem, not related inheritance |
 | `polymorphism_bringup` | 38/45, 84.4% | 14/03/2023 | last few failures to fix, seems to be ctor problem, not related polymorphism |
 | `stream` | 1/65, 1.5% | 17/03/2023 | just Parse ERRORs to be fixed |
