@@ -79,7 +79,7 @@ benchmark-logs> egrep "Assertion|ERROR" * -rn | egrep -v "//" | egrep "ERROR.*" 
 ```
 
 ## 17/03/2023: 
-Pass rate: 235362
+Pass rate: 25/362
 ```
 benchmark-logs-cpp$ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 1 | rev | sort | uniq -c
       7 VERIFICATION FAILED
