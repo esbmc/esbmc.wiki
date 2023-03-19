@@ -11,6 +11,7 @@ ESBMC v7 supports the following C++ features:
    * [x] multi-level polymorhism
    * [x] pure virtual method
    * [x] virtual inheritance (the diamond problem)
+   * [ ] Base initialization for the most-derivied class
    * [ ] virtual destructor
 
 # Features WIP:
@@ -43,8 +44,8 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 | Test Suite | Pass Rate | Date | Remarks |
 | --- | --- | --- | --- |
 | `cpp` | 25/362, 7% | 11/02/2023 | low pass rate due to TCs using mixed groups of OMs. We focus on fixing one group of OM each time. See next section for error signature stats |
-| `inheritance_bringup`  | 13/15, 86.7% | 14/03/2023 | last two failures to fix, seems to be ctor problem, not related inheritance |
-| `polymorphism_bringup` | 38/45, 84.4% | 14/03/2023 | last few failures to fix, seems to be ctor problem, not related polymorphism |
+| `inheritance_bringup`  | 13/15, 86.7% | 14/03/2023 | Skipped as they are not passable even by the old esbmc-v2.1 |
+| `polymorphism_bringup` | 38/45, 84.4% | 14/03/2023 | 2x TC failures are caused by Base initialization for the most-derivied class. 2x TC failures are caused by virtual destructors. The remaining failures are Skipped as they are not passable even by the old esbmc-v2.1 |
 | `stream` | 1/65, 1.5% | 17/03/2023 | just Parse ERRORs to be fixed |
 |`string` | 0/233, 0% | 17/03/2023 | just Parse ERRORs to be fixed |
 
