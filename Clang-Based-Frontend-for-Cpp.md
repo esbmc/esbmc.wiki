@@ -50,10 +50,10 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 |`string` | 0/233, 0% | 17/03/2023 | just Parse ERRORs to be fixed |
 
 
-# Error signatures tracking for esbmc-cpp/cpp:
+# Tracking Error Signatures for esbmc-cpp/cpp test suite:
 Since we've added the support for most of the key features, most, if not all, errors are of the type `PARSE ERRORS` in our OMs for STL test suites. There's no need to track parse errors for those test suites. See section `Summary of Pass Rate in Each Test Suite` for the most up-to-date pass rate. 
 
-But for `cpp` test suite, it contain TCs using a mixture of OMS and *might* contains some more advanced language structs. Hence, we just track the error signatures in `cpp` suite in this section. 
+But for `cpp` test suite, it contain TCs using a mixture of OMs and *might* contains some more advanced language structs. Hence, we just track the error signatures in `cpp` suite in this section. 
 
 ## 11/02/2023:
 Pass rate: 23/362
