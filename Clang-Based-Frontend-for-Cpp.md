@@ -49,7 +49,7 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 | --- | --- | --- | --- |
 | `cpp` | 25/362, 7% | 17/03/2023 | low pass rate due to TCs using mixed groups of OMs. We focus on fixing one group of OM each time. See next section for error signature stats |
 | `inheritance_bringup`  | 14/15, 93.3% | 19/03/2023 | Skipped as the last TC is not passable even by the old esbmc-v2.1 |
-| `polymorphism_bringup` | 39/45, 86.7% | 19/03/2023 | 1x TC failure is caused by [issue 938](https://github.com/esbmc/esbmc/issues/938). 2x TC failures are caused by virtual destructors. The remaining failures are skipped as they are not passable even by the old esbmc-v2.1 |
+| `polymorphism_bringup` | 39/45, 86.7% | 19/03/2023 | 1x TC failure is caused by [issue 938](https://github.com/esbmc/esbmc/issues/938). 2x TC failures are caused by [issue 940](https://github.com/esbmc/esbmc/issues/940). The remaining failures are skipped as they are not passable even by the old esbmc-v2.1 |
 | `stream` | 1/65, 1.5% | 17/03/2023 | just Parse ERRORs to be fixed |
 |`string` | 0/233, 0% | 17/03/2023 | just Parse ERRORs to be fixed |
 
