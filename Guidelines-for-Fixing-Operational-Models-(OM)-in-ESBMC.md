@@ -56,7 +56,7 @@ egrep "/library.*:[0-9]+:[0-9]+: error" error.txt -o | cut -d':' -f1 | sort | un
 ```
 
 Output:
-```
+```R
       1 /library/cassert
       2 /library/cstring
       3 /library/exception
@@ -70,7 +70,7 @@ Then we know how many errors we need to fix in each dependency OM for a specific
 
 # Guideline to fix errors in each OM:
 First we need to separate this OM from the include tree using the following TC template
-```
+```cpp
 #include <your-target-OM>
 
 int main()
