@@ -64,7 +64,22 @@ Output:
     232 /library/string
 ```
 
-Then we know how many errors we need to fix in each dependency OM for a specific test case. 
+Then we know how many errors we need to fix in each dependency OM for a specific test case. See next subsection for guidelines to fix them.
+
+# Guideline to fix errors in each OM:
+First we need to separate this OM from the include tree using the following TC template
+```
+#include <your-target-OM>
+
+int main()
+{
+  return 0;
+}
+
+```
+
+Then fix all errors reported by clang, and submit a PR that enables the above test case. 
+
 
 # What kind of APIs should a OM provide? 
 To answer this question, we need to look at what kind of APIS are provided in the corresponding C++ standard library. The following links gives a good overview of the standard libraries. 
