@@ -12,25 +12,7 @@ The following subsections uses the example TC `regression/esbmc-cpp/stream/istre
 
 # Get a list of included library dependencies for a specific TC
 ```
-../../clang11/bin/clang++ \
- -cc1 -triple x86_64-unknown-linux-gnu -emit-obj -mrelax-all -disable-free -disable-llvm-verifier -discard-value-names \
- -main-file-name main.cpp \
- -mrelocation-model static -mframe-pointer=all \
- -fmath-errno -fno-rounding-math -mconstructor-aliases -munwind-tables \
- -target-cpu x86-64 -fno-split-dwarf-inlining -debugger-tuning=gdb -v -H \
- -sys-header-deps -resource-dir /home/<patch-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0 \
- -I ../library/ \
- -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/c++/10 \
- -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/x86_64-linux-gnu/c++/10 \
- -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/x86_64-linux-gnu/c++/10 \
- -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/c++/10/backward \
- -internal-isystem /usr/local/include \
- -internal-isystem /home/<patch-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0/include \
- -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include \
- -internal-externc-isystem /usr/include -w -fdeprecated-macro -fdebug-compilation-dir /home/<patch-to-ESBMC>/ESBMC_Project/release/bin \
- -ferror-limit 0 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig \
- -o /tmp/main-3acea2.o -x c++ \
- stream/istream_get_1/main.cpp
+clang++ -H test_main.cpp -I ../library/ -ferror-limit=1 -v -w
 ```
 `-I ../library/` points to ESBMC's OM library. <br>
 `-H` to print patch of included files in a hierarchical format. `-v` for verbose. `-w` to suppress all warnings. <br>
@@ -63,8 +45,27 @@ Manually deleting the error (if there is any) gives the following list:
 
 # Get all errors for a specific TC
 ```
-clang++ -H test_main.cpp -I ../library/ -ferror-limit=0 -v -w > error.txt 2>&1
+../../clang11/bin/clang++ \
+ -cc1 -triple x86_64-unknown-linux-gnu -emit-obj -mrelax-all -disable-free -disable-llvm-verifier -discard-value-names \
+ -main-file-name main.cpp \
+ -mrelocation-model static -mframe-pointer=all \
+ -fmath-errno -fno-rounding-math -mconstructor-aliases -munwind-tables \
+ -target-cpu x86-64 -fno-split-dwarf-inlining -debugger-tuning=gdb -v -H \
+ -sys-header-deps -resource-dir /home/<patch-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0 \
+ -I ../library/ \
+ -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/c++/10 \
+ -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/x86_64-linux-gnu/c++/10 \
+ -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/x86_64-linux-gnu/c++/10 \
+ -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/c++/10/backward \
+ -internal-isystem /usr/local/include \
+ -internal-isystem /home/<patch-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0/include \
+ -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include \
+ -internal-externc-isystem /usr/include -w -fdeprecated-macro -fdebug-compilation-dir /home/<patch-to-ESBMC>/ESBMC_Project/release/bin \
+ -ferror-limit 0 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig \
+ -o /tmp/main-3acea2.o -x c++ \
+ stream/istream_get_1/main.cpp > error.txt 2>&1
 ```
+The arguments used in the above command matches the compilter arguments used in ESMBC's clang-cpp frontend. 
 
 This command outputs everything to `error.txt` file which contains all erorrs reported by clang for each dependency OM. 
 
