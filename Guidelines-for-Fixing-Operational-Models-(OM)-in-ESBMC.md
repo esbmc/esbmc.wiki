@@ -28,7 +28,9 @@ The following subsections uses the example TC `regression/esbmc-cpp/stream/istre
  -internal-isystem /home/<patch-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0/include \
  -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include \
  -internal-externc-isystem /usr/include -w -fdeprecated-macro -fdebug-compilation-dir /home/<patch-to-ESBMC>/ESBMC_Project/release/bin \
- -ferror-limit 0 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig -o /tmp/main-3acea2.o -x c++ stream/istream_get_1/main.cpp
+ -ferror-limit 0 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig \
+ -o /tmp/main-3acea2.o -x c++ \
+ stream/istream_get_1/main.cpp
 ```
 `-I ../library/` points to ESBMC's OM library. <br>
 `-H` to print patch of included files in a hierarchical format. `-v` for verbose. `-w` to suppress all warnings. <br>
