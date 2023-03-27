@@ -17,6 +17,8 @@ clang++ -H test_main.cpp -I ../library/ -ferror-limit=1 -v -w
 `-I ../library/` points to ESBMC's OM library. <br>
 `-H` to print patch of included files in a hierarchical format. `-v` for verbose. `-w` to suppress all warnings. <br>
 `-ferror-limit=1` just print one and only one error. 
+(clang man page: https://clang.llvm.org/docs/ClangCommandLineReference.html#include-path-management)
+
 Manually deleting the error (if there is any) gives the following list: 
 ```
 . ../library/iostream
