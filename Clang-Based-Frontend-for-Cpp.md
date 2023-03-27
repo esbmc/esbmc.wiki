@@ -18,7 +18,8 @@ ESBMC v7 supports the following C++ features:
      * tracked by [issue 938](https://github.com/esbmc/esbmc/issues/938)
 
 # Features WIP:
-- start to fix our OMs for STL libraries
+- Fixing our OMs for STL libraries
+   * See guidelines: https://github.com/esbmc/esbmc/wiki/Guidelines-for-Fixing-Operational-Models-(OM)-in-ESBMC
 
 # Bug Backlog:
 - Bugs relating to new-delete dynamic alloc: 
