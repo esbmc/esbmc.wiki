@@ -6,7 +6,7 @@ This guideline aims to help us to:
 3. Avoid random fixes which could lead to spaghetti and overcomplicated code which is harmful to our software's maintainability and extendibility.
    * The general principle is that If there's a simple fix to the OM, then we don't want to patch ESBMC. Because we don't want to patch ESBMC following a red herring error/assertion/test case (TC) failure.
 
-N.B. Make sure the `clang++` binary you'll be using points to the one used by ESBMC binary, rather than the system's `clang++`. Otherwise, you may get inconsistent error sigatures. 
+N.B. Make sure the `clang++` binary you'll be using points to the one used by ESBMC binary, rather than the system's `clang++`. Otherwise, you may get inconsistent error signatures. 
 
 The following subsections uses the example TC `regression/esbmc-cpp/stream/istream_get_1`. So, `test_main.cpp` == `regression/esbmc-cpp/stream/istream_get_1/main.cpp`, and `../library/` == `src/cpp/library`.
 
