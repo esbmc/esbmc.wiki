@@ -65,7 +65,7 @@ Manually deleting the error (if there is any) gives the following list:
  -o /tmp/main-3acea2.o -x c++ \
  stream/istream_get_1/main.cpp > error.txt 2>&1
 ```
-The arguments used in the above command matches the compilter arguments used in ESMBC's clang-cpp frontend. 
+The arguments used in the above command matches the compiler arguments used in ESMBC's clang-cpp frontend. 
 
 This command outputs everything to `error.txt` file which contains all erorrs reported by clang for each dependency OM. 
 
