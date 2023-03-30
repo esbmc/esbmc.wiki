@@ -51,16 +51,16 @@ Manually deleting the error (if there is any) gives the following list:
  -mrelocation-model static -mframe-pointer=all \
  -fmath-errno -fno-rounding-math -mconstructor-aliases -munwind-tables \
  -target-cpu x86-64 -fno-split-dwarf-inlining -debugger-tuning=gdb -v -H \
- -sys-header-deps -resource-dir /home/<patch-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0 \
+ -sys-header-deps -resource-dir /home/<path-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0 \
  -I ../library/ \
  -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/c++/10 \
  -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/x86_64-linux-gnu/c++/10 \
  -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/x86_64-linux-gnu/c++/10 \
  -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/c++/10/backward \
  -internal-isystem /usr/local/include \
- -internal-isystem /home/<patch-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0/include \
+ -internal-isystem /home/<path-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0/include \
  -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include \
- -internal-externc-isystem /usr/include -w -fdeprecated-macro -fdebug-compilation-dir /home/<patch-to-ESBMC>/ESBMC_Project/release/bin \
+ -internal-externc-isystem /usr/include -w -fdeprecated-macro -fdebug-compilation-dir /home/<path-to-ESBMC>/ESBMC_Project/release/bin \
  -ferror-limit 0 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig \
  -o /tmp/main-3acea2.o -x c++ \
  stream/istream_get_1/main.cpp > error.txt 2>&1
