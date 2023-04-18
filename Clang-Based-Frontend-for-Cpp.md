@@ -23,6 +23,9 @@ ESBMC v7 supports the following C++ features:
 
 # Backlog:
 Issues are listed from high to low priority in each subsection: 
+- Architectural issues:
+  * [Language standard] https://github.com/esbmc/esbmc/issues/972:
+    * We'll probably need to migrate to C++14 as soon as we have a good passing rate in either stream or string benchmark.
 - Feature issues: 
   * [dangling pointer] https://github.com/esbmc/esbmc/issues/894 
   * [most derived] https://github.com/esbmc/esbmc/issues/938
