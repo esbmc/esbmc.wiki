@@ -52,7 +52,7 @@ Manually deleting the error (if there is any) gives the following list:
  -fmath-errno -fno-rounding-math -mconstructor-aliases -munwind-tables \
  -target-cpu x86-64 -fno-split-dwarf-inlining -debugger-tuning=gdb -v -H \
  -sys-header-deps -resource-dir /home/<path-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0 \
- -I ../library/ \
+ -I <path-to-OM-library>/library/ \
  -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/c++/10 \
  -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/x86_64-linux-gnu/c++/10 \
  -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/x86_64-linux-gnu/c++/10 \
