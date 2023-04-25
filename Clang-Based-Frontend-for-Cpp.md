@@ -5,9 +5,9 @@ ESBMC v7 supports the following C++ features:
 - constructors and destructors
 - lvalue reference
 - (rvalue) temporary
-- tempalte
-   * https://github.com/esbmc/esbmc/issues/989 
-   * To be resolved after the enablement of `string` benchmarks and before the enablement of `algorithm` or `vector` benchmarks.
+- template
+   * [x] https://github.com/esbmc/esbmc/issues/989 
+     * To be resolved after the enablement of `string` benchmarks and before the enablement of `algorithm` or `vector` benchmarks.
 - inheritance
 - Polymorphism:
    * [x] single-level polymorhism
