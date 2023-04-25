@@ -30,13 +30,13 @@ Issues are listed from high to low priority in each subsection:
   * [Language standard] https://github.com/esbmc/esbmc/issues/972:
     * We'll probably need to migrate to C++14 as soon as we have a good passing rate in either stream or string benchmark.
 - Feature issues: 
+  * [Template specializations] https://github.com/esbmc/esbmc/issues/989
   * [dangling pointer] https://github.com/esbmc/esbmc/issues/894 
   * [most derived] https://github.com/esbmc/esbmc/issues/938
   * [Segfault] https://github.com/esbmc/esbmc/issues/924 
   * [formalisation dynamic alloc] https://github.com/esbmc/esbmc/issues/825
 - OM issues:
   * [OM simplification] https://github.com/esbmc/esbmc/issues/965
-  * [String OM] https://github.com/esbmc/esbmc/issues/832
 
 # Development Tracking: 
 The new clang-based frontend is under development. We are currently working to pass the benchmark `regression/esbmc-cpp/cpp` which contains 367 test cases. Please see benchmark stats in each subsection. 
