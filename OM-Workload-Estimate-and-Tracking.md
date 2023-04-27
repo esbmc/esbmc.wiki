@@ -9,9 +9,9 @@ sed 's/ \+/,/g' output.txt > output.csv
 ```
 
 ## Workload estimate and progress tracking: 
-|LOC|OM file name|Status|Remarks|Number of Issues Logged|Number of PRs (fixes)|
+|LOC|OM file name|Status|Remarks|Issues Logged|PRs (fixes)|
 |---|---|---|---|---|---|
-|2845|./string|||||
+|2845|./string|$\textcolor{orange}{\textsf{WIP}}$|Parse errors and frontend extensions for more complicated code structures|[Issue832](https://github.com/esbmc/esbmc/issues/832), [PR989](https://github.com/esbmc/esbmc/issues/989)(large feature onhold, moved to backlog), [Isue991](https://github.com/esbmc/esbmc/issues/991)(2x issues) |[PR988](https://github.com/esbmc/esbmc/pull/988)|
 |2300|./algorithm|||||
 |1879|./map|||||
 |1541|./list|||||
@@ -20,24 +20,24 @@ sed 's/ \+/,/g' output.txt > output.csv
 |716|./vector|||||
 |486|./cctype|||||
 |454|./locale|||||
-|378|./ios|||||
+|378|./ios|$\textcolor{green}{\textsf{Done}}$|Fixed MemberExpr assign|[Issue961](https://github.com/esbmc/esbmc/issues/961)(2x Issues)|[PR968](https://github.com/esbmc/esbmc/pull/968), [PR969](https://github.com/esbmc/esbmc/pull/969), [PR973](https://github.com/esbmc/esbmc/pull/973)|
 |369|./iterator|||||
 |346|./functional|||||
-|324|./cstring|||||
+|324|./cstring|$\textcolor{green}{\textsf{Done}}$|Fixed parse errors|N/A|[PR960](https://github.com/esbmc/esbmc/pull/960)|
 |281|./valarray|||||
 |243|./cmath|||||
-|242|./istream|||||
+|242|./istream|$\textcolor{green}{\textsf{Done}}$|Fixed empty component name|[Issue975](https://github.com/esbmc/esbmc/issues/975)|[PR979](https://github.com/esbmc/esbmc/pull/979)|
 |212|./tags|||||
 |197|./fstream|||||
 |167|./cstdlib|||||
 |160|./sstream|||||
 |151|./queue|||||
-|135|./ostream|||||
+|135|./ostream|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR973](https://github.com/esbmc/esbmc/pull/973)|
 |132|./memory|||||
-|125|./stdexcept|||||
-|123|./cstdio|||||
-|115|./exception|||||
-|110|./streambuf|||||
+|125|./stdexcept|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR958](https://github.com/esbmc/esbmc/pull/958)|
+|123|./cstdio|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR944](https://github.com/esbmc/esbmc/pull/944)|
+|115|./exception|$\textcolor{green}{\textsf{Done}}$|Fixed class ids for VFT and MemberExpr|medium fix, no issues raised|[PR947](https://github.com/esbmc/esbmc/pull/947), [PR948](https://github.com/esbmc/esbmc/pull/948)|
+|110|./streambuf|$\textcolor{green}{\textsf{Done}}$|Fixed parse errors and pure virtual functions issues |medium fix, no issues raised|[PR954](https://github.com/esbmc/esbmc/pull/954)|
 |106|./numeric|||||
 |97|./complex|||||
 |85|./stack|||||
@@ -57,13 +57,13 @@ sed 's/ \+/,/g' output.txt > output.csv
 |33|./systemc/kernel/sc_module.h|||||
 |31|./systemc/communication/sc_signal.h|||||
 |30|./iostream|||||
-|29|./cstdarg|||||
-|28|./definitions.h|||||
+|29|./cstdarg|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR943](https://github.com/esbmc/esbmc/pull/943)|
+|28|./definitions.h|$\textcolor{green}{\textsf{Done}}$|Fixed parse errors|small fix, no issues raised|[PR958](https://github.com/esbmc/esbmc/pull/958)|
 |27|./systemc/kernel/sc_sensitive.h|||||
 |27|./csetjmp|||||
 |23|./clocale|||||
-|20|./iomanip|||||
-|20|./cassert|||||
+|20|./iomanip|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR973](https://github.com/esbmc/esbmc/pull/973)|
+|20|./cassert|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR958](https://github.com/esbmc/esbmc/pull/958)|
 |19|./pair|||||
 |16|./cfloat|||||
 |15|./climits|||||
@@ -78,7 +78,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 |1|./string.h|||||
 |1|./stdlib.h|||||
 |1|./stdio.h|||||
-|1|./cstddef|||||
+|1|./cstddef|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR943](https://github.com/esbmc/esbmc/pull/943)|
 |0|./file.csv|||||
 
 
