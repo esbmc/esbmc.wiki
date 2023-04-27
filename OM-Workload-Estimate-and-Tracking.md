@@ -25,7 +25,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 |346|./functional|||||
 |324|./cstring|$\textcolor{green}{\textsf{Done}}$|Fixed parse errors|N/A|[PR960](https://github.com/esbmc/esbmc/pull/960)|
 |281|./valarray|||||
-|243|./cmath|||||
+|243|./cmath|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR993](https://github.com/esbmc/esbmc/pull/993)|
 |242|./istream|$\textcolor{green}{\textsf{Done}}$|Fixed empty component name|[Issue975](https://github.com/esbmc/esbmc/issues/975)|[PR979](https://github.com/esbmc/esbmc/pull/979)|
 |212|./tags|||||
 |197|./fstream|||||
