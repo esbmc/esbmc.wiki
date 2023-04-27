@@ -44,28 +44,15 @@ Manually deleting the error (if there is any) gives the following list:
 ```
 
 # Get all errors for a specific TC
+Do NOT simply use the clang invocation cmd line as it will probably show more errors, such as missing declaration for "__ESBMC__assert" or some intrinsics. 
+
+Use the following patch to view all errors in an OM: 
+[show_all_clang_errors_patch.txt](https://github.com/esbmc/esbmc/files/11342971/show_all_clang_errors_patch.txt)
+
 ```
-../../clang11/bin/clang++ \
- -cc1 -triple x86_64-unknown-linux-gnu -emit-obj -mrelax-all -disable-free -disable-llvm-verifier -discard-value-names \
- -main-file-name main.cpp \
- -mrelocation-model static -mframe-pointer=all \
- -fmath-errno -fno-rounding-math -mconstructor-aliases -munwind-tables \
- -target-cpu x86-64 -fno-split-dwarf-inlining -debugger-tuning=gdb -v -H \
- -sys-header-deps -resource-dir /home/<path-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0 \
- -I <path-to-OM-library>/library/ \
- -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/c++/10 \
- -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/x86_64-linux-gnu/c++/10 \
- -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/x86_64-linux-gnu/c++/10 \
- -internal-isystem /usr/lib/gcc/x86_64-linux-gnu/10/../../../../include/c++/10/backward \
- -internal-isystem /usr/local/include \
- -internal-isystem /home/<path-to-ESBMC>/ESBMC_Project/clang11/lib/clang/11.0.0/include \
- -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include \
- -internal-externc-isystem /usr/include -w -fdeprecated-macro -fdebug-compilation-dir /home/<path-to-ESBMC>/ESBMC_Project/release/bin \
- -ferror-limit 0 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig \
- -o /tmp/main-3acea2.o -x c++ \
- stream/istream_get_1/main.cpp > error.txt 2>&1
+./esbmc main.cpp -I library/ > error.txt
 ```
-The arguments used in the above command matches the compiler arguments used in ESMBC's clang-cpp frontend. 
+where main.cpp is the sanity check TC for an OM, library points to our OMs as in src/cpp/library. 
 
 This command outputs everything to `error.txt` file which contains all erorrs reported by clang for each dependency OM. 
 
