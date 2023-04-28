@@ -48,7 +48,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 |64|./utility|||||
 |63|./limits|||||
 |59|./typeinfo|||||
-|53|./new|||||
+|53|./new|$\textcolor{green}{\textsf{Done}}$|Fixes applied in OM, resolved conversion errors in frontend|[Issue987](https://github.com/esbmc/esbmc/issues/987)|[PR995](https://github.com/esbmc/esbmc/pull/995)|
 |45|./csignal|||||
 |40|./systemc/communication/sc_signal_ports.h|||||
 |35|./systemc.h|||||
