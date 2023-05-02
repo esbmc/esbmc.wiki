@@ -81,9 +81,9 @@ sed 's/ \+/,/g' output.txt > output.csv
 |1|./cstddef|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR943](https://github.com/esbmc/esbmc/pull/943)|
 
 
-27/03 - 29/04: Done 15/66 OMs, enabled 150 ish TCs, 3-4 OMs done per week
-Remaining OMs: 51 OMs to fix. 
-Estimate: expected approximately 12 weeks to finish all of them based on current development speed, plus 2-3 weeks to support Templates (May)
+- 27/03 - 29/04: Done 15/66 OMs, enabled 150 ish TCs, 3-4 OMs done per week
+- Remaining OMs: 51 OMs to fix. 
+  * Estimate: expected approximately 12 weeks to finish all of them based on current development speed, plus 2-3 weeks to support Templates (May)
 
 
 
