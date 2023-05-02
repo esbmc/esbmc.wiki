@@ -79,7 +79,6 @@ sed 's/ \+/,/g' output.txt > output.csv
 |1|./stdlib.h|||||
 |1|./stdio.h|||||
 |1|./cstddef|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR943](https://github.com/esbmc/esbmc/pull/943)|
-|0|./file.csv|||||
 
 
 
