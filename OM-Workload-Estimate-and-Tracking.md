@@ -83,7 +83,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 
 - 27/03 - 29/04: Done 15/66 OMs, enabled 150 ish TCs, 3-4 OMs done per week
 - Remaining OMs: 51 OMs to fix. 
-  * Estimate: expected approximately 12 weeks to finish all of them based on current development speed, plus 2-3 weeks to support Templates (May)
+  * Estimate: expected approximately 12 weeks to finish all of them based on current development speed, plus 2-3 weeks to support Templates (to be completed in May before nexr project QRM)
 
 
 
