@@ -85,7 +85,20 @@ sed 's/ \+/,/g' output.txt > output.csv
 - Remaining OMs: 51 OMs to fix. 
   * Estimate: expected approximately 12 weeks to finish all of them based on current development speed, plus 2-3 weeks to support Templates (to be completed in May before nexr project QRM)
 
-
-
-
-
+## CUDA verification progress tracking: 
+|LOC|OM file name|Status|Remarks|Issues Logged|PRs (fixes)|
+|---|---|---|---|---|---|
+|1850|./call_kernel.h|||||
+|1167|./curand_kernel.h|||||
+|1114|./cuda_runtime_api.h|||||
+|829|./curand.h|||||
+|734|./sm_atomic_functions.h|||||
+|416|./vector_types.h|||||
+|314|./cuda.h|||||
+|275|./driver_types.h|||||
+|174|./cuda_device_runtime_api.h|||||
+|146|./device_launch_parameters.h|$\textcolor{orange}{\textsf{WIP}}$||||
+|138|./host_defines.h|||||
+|11|./file.txt|||||
+|9|./curand_precalc.h|||||
+|1|./builtin_types.h|||||
