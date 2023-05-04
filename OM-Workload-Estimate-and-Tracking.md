@@ -97,7 +97,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 |314|./cuda.h|||||
 |275|./driver_types.h|||||
 |174|./cuda_device_runtime_api.h|||||
-|146|./device_launch_parameters.h|$\textcolor{orange}{\textsf{WIP}}$||||
+|146|./device_launch_parameters.h|$\textcolor{orange}{\textsf{WIP}}$|function call: not enough arguments|||
 |138|./host_defines.h|||||
 |11|./file.txt|||||
 |9|./curand_precalc.h|||||
