@@ -63,6 +63,27 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 |`string` | 26/259, 10% | 28/04/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/4829621807/jobs/8604872806#step:12:34404) |
 
 
+The following lines are used to fix the TCs, and added here for future reference: 
+The commands below are for future reference: 
+Fix the include path for Linux CIs: 
+```bash
+egrep "\-I ~/libraries" . -rl | xargs sed -i 's/-I \~\/libraries/-I \/__w\/esbmc\/esbmc\/src\/cpp\/library/g'
+```
+Add tag for each TC in a test suite: 
+```python
+from pathlib import Path
+for path in Path('./').rglob('test.desc'):
+    print(path)
+    f = open(path,'r')
+    lines = f.readlines()[:-1]
+    lines.append("<item_10_mode>KNOWNBUG</item_10_mode>" + "\n")
+    lines.append("</test-case>")
+    f.close()
+    f = open(path,'w')
+    f.writelines(lines)
+```
+
+
 # Tracking Error Signatures for esbmc-cpp/cpp test suite:
 Since we've added the support for most of the key features, most, if not all, errors are of the type `PARSE ERRORS` in our OMs for STL test suites. There's no need to track parse errors for those test suites. See section `Summary of Pass Rate in Each Test Suite` for the most up-to-date pass rate. 
 
