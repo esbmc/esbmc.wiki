@@ -56,11 +56,13 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 # Summary of Pass Rate in Each Test Suite: 
 | Test Suite | Pass Rate | Date | Remarks |
 | --- | --- | --- | --- |
-| `cpp` | 107/388, 28% | 28/04/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/4829619502/jobs/8604867555#step:12:35334)|
+| `cpp` | 119/400, 30% | 05/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5180079866/jobs/9333790168#step:12:36256)|
 | `inheritance_bringup`  | 14/15, 93.3% | 19/03/2023 | Skipped as the last TC is not passable even by the old esbmc-v2.1 |
 | `polymorphism_bringup` | 39/45, 86.7% | 19/03/2023 | 1x TC failure is caused by [issue 938](https://github.com/esbmc/esbmc/issues/938). 2x TC failures are caused by [issue 940](https://github.com/esbmc/esbmc/issues/940). The remaining failures are skipped as they are not passable even by the old esbmc-v2.1 |
-| `stream` | 27/92, 29% | 28/04/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/4829624111/jobs/8604877854#step:12:9035)|
-|`string` | 26/259, 10% | 28/04/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/4829621807/jobs/8604872806#step:12:34404) |
+| `stream` | 39/104, 38% | 28/04/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5180085011/jobs/9333800731#step:12:9103)|
+|`string` | 38/271, 14% | 05/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5180082511/jobs/9333795488#step:12:36229) |
+|`cbmc` | 40/77, 61% | 05/06/2023 | This suite contains 'Template_XXX' TCs only. Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5180090259/jobs/9333813542#step:12:1011) |
+|`template` | 43/62, 61% | 05/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5180088934/jobs/9333810372#step:12:2137) |
 
 
 The following lines are used to fix the TCs, and added here for future reference: 
