@@ -87,16 +87,15 @@ sed 's/ \+/,/g' output.txt > output.csv
 |LOC|OM file name|Status|Remarks|Issues Logged|PRs (fixes)|
 |---|---|---|---|---|---|
 |1850|./call_kernel.h|||||
-|1167|./curand_kernel.h|||||
+|1167|./curand_kernel.h|exist_error||||
 |1114|./cuda_runtime_api.h|||||
-|829|./curand.h|||||
-|734|./sm_atomic_functions.h|||||
-|416|./vector_types.h|||||
+|829|./curand.h|exist error||||
+|734|./sm_atomic_functions.h|No need to fix||||
+|416|./vector_types.h|No need to fix||||
 |314|./cuda.h|||||
-|275|./driver_types.h|||||
+|275|./driver_types.h|No need to fix||||
 |174|./cuda_device_runtime_api.h|||||
 |146|./device_launch_parameters.h|$\textcolor{orange}{\textsf{WIP}}$|function call: not enough arguments|||
-|138|./host_defines.h|||||
-|11|./file.txt|||||
-|9|./curand_precalc.h|||||
-|1|./builtin_types.h|||||
+|138|./host_defines.h|No need to fix||||
+|9|./curand_precalc.h|No need to fix||||
+|1|./builtin_types.h|No need to fix||||
