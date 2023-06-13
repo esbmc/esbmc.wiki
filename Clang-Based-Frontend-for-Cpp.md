@@ -63,7 +63,7 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 |`string` | 38/271, 14% | 05/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5180082511/jobs/9333795488#step:12:36229) |
 |`cbmc` | 102/112, 91% | 13/06/2023 | This suite contains 'Template_XXX' TCs only. Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255614468/jobs/9495769455#step:12:691) |
 |`gcc-template-tests` | 93/105, 89% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255617205/jobs/9495775536#step:12:783) |
-|`template` | 81/97, 84% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255621159/jobs/9495784419#step:12:2190) |
+|`template` | 81/97, 84% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255621159/jobs/9495784419#step:12:2190) - apart from TC `template_1/2`, the remaining failed ones are either OM dependent or not even passable by v2.1|
 
 
 The following lines are used to fix the TCs, and added here for future reference: 
