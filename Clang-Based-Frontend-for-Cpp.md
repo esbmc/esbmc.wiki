@@ -62,8 +62,8 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 | `stream` | 39/104, 38% | 28/04/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5180085011/jobs/9333800731#step:12:9103)|
 |`string` | 38/271, 14% | 05/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5180082511/jobs/9333795488#step:12:36229) |
 |`cbmc` | 102/112, 91% | 13/06/2023 | This suite contains 'Template_XXX' TCs only. Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255614468/jobs/9495769455#step:12:691) |
-|`gcc-template-tests` | 93/105, 89% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255617205/jobs/9495775536#step:12:783) |
-|`template` | 81/97, 84% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255621159/jobs/9495784419#step:12:2190) - apart from TC `template_1/2`, the remaining failed ones are either OM dependent or not even passable by v2.1|
+|`gcc-template-tests` | 93/105, 89% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255617205/jobs/9495775536#step:12:783) - apart from `arg6`, `const1`, `spec26`, `union1` and `vtable1`, the remaining failed TCs are not passable by v2.1|
+|`template` | 81/97, 84% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255621159/jobs/9495784419#step:12:2190) - apart from `template_1/2`, the remaining failed TCs are either OM dependent or not passable by v2.1|
 
 
 The following lines are used to fix the TCs, and added here for future reference: 
@@ -90,47 +90,4 @@ for path in Path('./').rglob('test.desc'):
 # Tracking Error Signatures for esbmc-cpp/cpp test suite:
 Since we've added the support for most of the key features, most, if not all, errors are of the type `PARSE ERRORS` in our OMs for STL test suites. There's no need to track parse errors for those test suites. See section `Summary of Pass Rate in Each Test Suite` for the most up-to-date pass rate. 
 
-But for `cpp` test suite, it contain TCs using a mixture of OMs and *might* contains some more advanced language structs. Hence, we just track the error signatures in `cpp` suite in this section. 
 
-## 11/02/2023:
-Pass rate: 23/362
-```
-benchmark-logs> egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 1 | rev | sort | uniq -c
-   7 VERIFICATION FAILED
-  16 VERIFICATION SUCCESSFUL
-```
-```
-benchmark-logs> egrep "Assertion|ERROR" * -rn | egrep -v "//" | egrep "ERROR.*" -o | sort | uniq -c
-   3 ERROR
-   1 ERROR: CONVERSION ERROR
-   2 ERROR: Can't resolve type symbol maintag-mycontainer at symbol squashing time
-   1 ERROR: Can't resolve type symbol maintag-mypair at symbol squashing time
-   1 ERROR: Can't resolve type symbol maintag-mysequence at symbol squashing time
-   1 ERROR: Declaration has an empty name:
-   1 ERROR: ERROR: ERROR: PARSING ERROR
-   3 ERROR: ERROR: PARSING ERROR
-   5 ERROR: Message from unrecognized k-induction child process
- 179 ERROR: PARSING ERROR
-   1 ERROR: Unrecognized clang builtin type <bound member function type>
-   3 ERROR: unexpected function argument: member
-   1 ERRORPARSING ERROR
-```
-
-## 17/03/2023: 
-Pass rate: 25/362
-```
-benchmark-logs-cpp$ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 1 | rev | sort | uniq -c
-      7 VERIFICATION FAILED
-     18 VERIFICATION SUCCESSFUL
-```
-```
-benchmark-logs-cpp$ egrep "Assertion|ERROR" * -rn | egrep -v "//" | cut -d':' -f3- | sort | uniq -c
-      2 ERROR: Can't resolve type symbol maintag-mycontainer at symbol squashing time
-      1 ERROR: Can't resolve type symbol maintag-mypair at symbol squashing time
-      1 ERROR: Can't resolve type symbol maintag-mysequence at symbol squashing time
-      2 ERROR: ERROR: PARSING ERROR
-      5 ERROR: Message from unrecognized k-induction child process
-    184 ERROR: PARSING ERROR
-      1 ERROR: unexpected function argument: member
-      2 PARSING ERROR
-```
