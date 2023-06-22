@@ -34,7 +34,9 @@ Issues are listed from high to low priority in each subsection:
   * [Template specializations] https://github.com/esbmc/esbmc/issues/989
   * [dangling pointer] https://github.com/esbmc/esbmc/issues/894 
   * [most derived] https://github.com/esbmc/esbmc/issues/938
+  * [zero initialization] https://github.com/esbmc/esbmc/issues/1103 
   * [formalisation dynamic alloc] https://github.com/esbmc/esbmc/issues/825
+  * [new] https://github.com/esbmc/esbmc/issues/924
 - OM issues:
   * [OM simplification] https://github.com/esbmc/esbmc/issues/965
 
