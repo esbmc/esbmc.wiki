@@ -14,11 +14,10 @@ ESBMC v7 supports the following C++ features:
    * [x] multi-level polymorhism
    * [x] pure virtual method
    * [x] virtual inheritance (the diamond problem)
-   * [ ] virtual destructor 
-     * blocked by [issue 940](https://github.com/esbmc/esbmc/issues/940)
-   * [ ] Base initialization for the most-derivied class (on-hold, )
-     * blocked by [issue 940](https://github.com/esbmc/esbmc/issues/940)
-     * tracked by [issue 938](https://github.com/esbmc/esbmc/issues/938)
+   * [ ] correct order of ctors/dtors: tracked by the umbrella issue [issue 940](https://github.com/esbmc/esbmc/issues/940), affected features are listed below: 
+     * Virtual destructor 
+     * Base initialization for the most-derivied class
+     * Order of destruction in case of object composition (part-whole relationship)
 
 # Features WIP:
 - Fixing our OMs for STL libraries
