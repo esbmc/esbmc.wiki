@@ -6,18 +6,19 @@ ESBMC v7 supports the following C++ features:
 - lvalue reference
 - (rvalue) temporary
 - template
-   * [ ] https://github.com/esbmc/esbmc/issues/989 
-     * To be resolved after the enablement of `string` benchmarks and before the enablement of `algorithm` or `vector` benchmarks.
+   * [ ] Umbrella issue: https://github.com/esbmc/esbmc/issues/989 
+     
 - inheritance
 - Polymorphism:
    * [x] single-level polymorhism
    * [x] multi-level polymorhism
    * [x] pure virtual method
    * [x] virtual inheritance (the diamond problem)
-   * [ ] correct order of ctors/dtors: tracked by the umbrella issue [issue 940](https://github.com/esbmc/esbmc/issues/940), affected features are listed below: 
-     * Virtual destructor 
-     * Base initialization for the most-derivied class
-     * Order of destruction in case of object composition (part-whole relationship)
+   * [ ] correct order of ctors/dtors: 
+     * tracked by the umbrella issue [issue 940](https://github.com/esbmc/esbmc/issues/940), affected features are listed below: 
+       * Virtual destructor 
+       * Base initialization for the most-derivied class
+       * Order of destruction in case of object composition (part-whole relationship)
 
 # Features WIP:
 - Fixing our OMs for STL libraries
