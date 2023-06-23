@@ -8,8 +8,7 @@ ESBMC v7 supports the following C++ features:
 - template
    * [ ] Umbrella issue: https://github.com/esbmc/esbmc/issues/989 
      
-- inheritance
-- Polymorphism:
+- inheritance and polymorphism:
    * [x] single-level polymorhism
    * [x] multi-level polymorhism
    * [x] pure virtual method
