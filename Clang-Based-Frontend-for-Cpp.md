@@ -30,7 +30,8 @@ Issues are listed from high to low priority in each subsection:
   * [Language standard] https://github.com/esbmc/esbmc/issues/972:
     * We'll probably need to migrate to C++14 as soon as we have a good passing rate in either stream or string benchmark.
 - Feature issues: 
-  * [Template specializations] https://github.com/esbmc/esbmc/issues/989
+  * [Template - umbrella issue] https://github.com/esbmc/esbmc/issues/989
+  * [Order of ctor/dtor - umbrella issue] https://github.com/esbmc/esbmc/issues/940
   * [dangling pointer] https://github.com/esbmc/esbmc/issues/894 
   * [most derived] https://github.com/esbmc/esbmc/issues/938
   * [zero initialization] https://github.com/esbmc/esbmc/issues/1103 
