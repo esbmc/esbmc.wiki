@@ -33,10 +33,14 @@ Issues are listed from high to low priority in each subsection:
   * [Template - umbrella issue] https://github.com/esbmc/esbmc/issues/989
   * [Order of ctor/dtor - umbrella issue] https://github.com/esbmc/esbmc/issues/940
   * [dangling pointer] https://github.com/esbmc/esbmc/issues/894 
-  * [most derived] https://github.com/esbmc/esbmc/issues/938
   * [zero initialization] https://github.com/esbmc/esbmc/issues/1103 
+  * [Corner cases]:
+    * [vtable setup for class template] https://github.com/esbmc/esbmc/issues/1127
+    * [unmaed union ctor] https://github.com/esbmc/esbmc/issues/1128
+    * [function as non-type parameter] https://github.com/esbmc/esbmc/issues/1129
   * [formalisation dynamic alloc] https://github.com/esbmc/esbmc/issues/825
   * [new] https://github.com/esbmc/esbmc/issues/924
+  
 - OM issues:
   * [OM simplification] https://github.com/esbmc/esbmc/issues/965
 
