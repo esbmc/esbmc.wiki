@@ -6,7 +6,7 @@ ESBMC v7 supports the following C++ features:
 - lvalue reference
 - (rvalue) temporary
 - template
-   * [ ] Umbrella issue: https://github.com/esbmc/esbmc/issues/989 
+   * [x] Umbrella issue: https://github.com/esbmc/esbmc/issues/989 (original estimate 2-3 weeks, logged 2.5 weeks)
      
 - inheritance and polymorphism:
    * [x] single-level polymorhism
@@ -33,7 +33,7 @@ Issues are listed from high to low priority in each subsection:
   * [zero initialization] https://github.com/esbmc/esbmc/issues/1103 
   * [Corner cases]:
     * [vtable setup for class template] https://github.com/esbmc/esbmc/issues/1127
-    * [unmaed union ctor] https://github.com/esbmc/esbmc/issues/1128
+    * [unamed union ctor] https://github.com/esbmc/esbmc/issues/1128
     * [function as non-type parameter] https://github.com/esbmc/esbmc/issues/1129
   * [formalisation dynamic alloc] https://github.com/esbmc/esbmc/issues/825
   * [new] https://github.com/esbmc/esbmc/issues/924
