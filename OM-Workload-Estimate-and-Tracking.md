@@ -62,7 +62,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 |23|./clocale|||||
 |20|./iomanip|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR973](https://github.com/esbmc/esbmc/pull/973)|
 |20|./cassert|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR958](https://github.com/esbmc/esbmc/pull/958)|
-|19|./pair|||||
+|19|./pair|Skipped|duplicate of \<utility\>|-|-|
 |16|./cfloat|||||
 |15|./climits|||||
 |15|./cerrno|||||
