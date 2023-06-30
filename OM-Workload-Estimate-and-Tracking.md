@@ -67,10 +67,10 @@ sed 's/ \+/,/g' output.txt > output.csv
 |15|./climits|||||
 |15|./cerrno|||||
 |13|./libstl.cpp|||||
-|12|./systemc/communication/sc_clock.h|skipped|Not being used in our benchmarks|-|-|
+|12|./systemc/communication/sc_clock.h|Skipped|Not being used in our benchmarks|-|-|
 |10|./file.txt|||||
 |9|./OM_compiler_defs.h|||||
-|8|./systemc/kernel/sc_wait.h|skipped|Not being used in our benchmarks|-|-|
+|8|./systemc/kernel/sc_wait.h|Skipped|Not being used in our benchmarks|-|-|
 |6|./unistd.h|||||
 |1|./.vimrc_local.vim|||||
 |1|./string.h|||||
