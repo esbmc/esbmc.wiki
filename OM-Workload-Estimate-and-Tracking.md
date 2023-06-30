@@ -49,7 +49,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 |53|./new|$\textcolor{green}{\textsf{Done}}$|Fixes applied in OM, resolved conversion errors in frontend|[Issue987](https://github.com/esbmc/esbmc/issues/987)|[PR995](https://github.com/esbmc/esbmc/pull/995)|
 |45|./csignal|||||
 |40|./systemc/communication/sc_signal_ports.h|Skipped|Not being used in our benchmarks|-|-|
-|35|./systemc.h|Skipped|-|-|-|
+|35|./systemc.h|Skipped|Not being used in our benchmarks|-|-|
 |35|./ciso646|||||
 |34|./float.h|||||
 |33|./systemc/kernel/sc_module.h|Skipped|Not being used in our benchmarks|-|-|
