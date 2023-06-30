@@ -68,7 +68,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 |15|./cerrno|||||
 |13|./libstl.cpp|Skipped|Not being used in our benchmarks|-|-|
 |12|./systemc/communication/sc_clock.h|Skipped|Not being used in our benchmarks|-|-|
-|9|./OM_compiler_defs.h|||||
+|9|./OM_compiler_defs.h|Skipped|Not an OM, just some compiler directives|||
 |8|./systemc/kernel/sc_wait.h|Skipped|Not being used in our benchmarks|-|-|
 |6|./unistd.h|||||
 |1|./.vimrc_local.vim|||||
