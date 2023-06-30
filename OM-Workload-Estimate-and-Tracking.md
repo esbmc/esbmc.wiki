@@ -70,15 +70,14 @@ sed 's/ \+/,/g' output.txt > output.csv
 |12|./systemc/communication/sc_clock.h|Skipped|Not being used in our benchmarks|-|-|
 |9|./OM_compiler_defs.h|Skipped|Not an OM, just some compiler directives|||
 |8|./systemc/kernel/sc_wait.h|Skipped|Not being used in our benchmarks|-|-|
-|6|./unistd.h|||||
-|1|./.vimrc_local.vim|||||
-|1|./string.h|||||
-|1|./stdlib.h|||||
-|1|./stdio.h|||||
+|6|./unistd.h||Only used in two TCs: try_catch/nec_ex10-io_[01/02]|||
+|1|./string.h|$\textcolor{green}{\textsf{Done}}$|Just #include \<cstring\>|||
+|1|./stdlib.h||Just #include "cstdlib" header|||
+|1|./stdio.h|$\textcolor{green}{\textsf{Done}}$|Just #include "cstdio"|||
 |1|./cstddef|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR943](https://github.com/esbmc/esbmc/pull/943)|
 
 
-- 27/03 - 29/04: Done 15/63 OMs, enabled 150 ish TCs, 3-4 OMs done per week
+- 27/03 - 29/04: Done 15/62 OMs, enabled 150 ish TCs, 3-4 OMs done per week
 - Remaining OMs: 49 OMs to fix. 
   * Estimate: expected approximately 12 weeks to finish all of them based on current development speed (April23 - May23), ~~plus 2-3 weeks to support Templates (done in https://github.com/esbmc/esbmc/issues/989)~~
 
