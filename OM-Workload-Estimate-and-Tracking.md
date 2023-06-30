@@ -66,9 +66,8 @@ sed 's/ \+/,/g' output.txt > output.csv
 |16|./cfloat|||||
 |15|./climits|||||
 |15|./cerrno|||||
-|13|./libstl.cpp|||||
+|13|./libstl.cpp|Skipped|Not being used in our benchmarks|-|-|
 |12|./systemc/communication/sc_clock.h|Skipped|Not being used in our benchmarks|-|-|
-|10|./file.txt|||||
 |9|./OM_compiler_defs.h|||||
 |8|./systemc/kernel/sc_wait.h|Skipped|Not being used in our benchmarks|-|-|
 |6|./unistd.h|||||
@@ -79,7 +78,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 |1|./cstddef|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR943](https://github.com/esbmc/esbmc/pull/943)|
 
 
-- 27/03 - 29/04: Done 15/64 OMs, enabled 150 ish TCs, 3-4 OMs done per week
+- 27/03 - 29/04: Done 15/63 OMs, enabled 150 ish TCs, 3-4 OMs done per week
 - Remaining OMs: 49 OMs to fix. 
   * Estimate: expected approximately 12 weeks to finish all of them based on current development speed (April23 - May23), ~~plus 2-3 weeks to support Templates (done in https://github.com/esbmc/esbmc/issues/989)~~
 
