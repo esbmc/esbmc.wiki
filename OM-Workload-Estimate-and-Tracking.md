@@ -29,7 +29,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 |242|./istream|$\textcolor{green}{\textsf{Done}}$|Fixed empty component name|[Issue975](https://github.com/esbmc/esbmc/issues/975)|[PR979](https://github.com/esbmc/esbmc/pull/979)|
 |212|./tags|||||
 |197|./fstream|||||
-|167|./cstdlib|$\textcolor{green}{\textsf{Done}}$|as part of [Issue1140](https://github.com/esbmc/esbmc/issues/1140)|N/A|[PR1141](https://github.com/esbmc/esbmc/pull/1141)|
+|167|./cstdlib|||||
 |160|./sstream|||||
 |151|./queue|||||
 |135|./ostream|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR973](https://github.com/esbmc/esbmc/pull/973)|
@@ -84,7 +84,7 @@ sed 's/ \+/,/g' output.txt > output.csv
   * Group 1 with LOC > 1000: 
     * string, algorithm, map, list, set, deque,vector
   * Group 2 with 100 < LOC < 1000: 
-    * locale, iterator, valarray, tags, fstream, sstream, queue, numeric
+    * cstdlib, locale, iterator, valarray, tags, fstream, sstream, queue, numeric
   * Group 3 with LOC < 100: 
     * complex, stack, bitset, typeinfo
 
