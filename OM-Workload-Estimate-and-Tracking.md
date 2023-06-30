@@ -77,9 +77,10 @@ sed 's/ \+/,/g' output.txt > output.csv
 |1|./cstddef|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR943](https://github.com/esbmc/esbmc/pull/943)|
 
 
-- 27/03 - 29/04: Done 15/62 OMs, enabled 150 ish TCs, 3-4 OMs done per week
-- Remaining OMs: 49 OMs to fix. 
-  * Estimate: expected approximately 12 weeks to finish all of them based on current development speed (April23 - May23), ~~plus 2-3 weeks to support Templates (done in https://github.com/esbmc/esbmc/issues/989)~~
+- 27/03 - 29/04: Done 15/64 OMs, enabled 150 ish TCs, 3-4 OMs done per week
+- [Done] Blocker ticker https://github.com/esbmc/esbmc/issues/989: ~~2-3 weeks to support Templates and resolve this umbrella ticker~~
+- [30 Jun 2023] Remaining OMs: 30 OMs to fix. 
+  * Estimate: expected approximately 10 weeks to finish all of them based on the previous development speed approximation
 
 ## CUDA verification progress tracking: 
 |LOC|OM file name|Status|Remarks|Issues Logged|PRs (fixes)|
