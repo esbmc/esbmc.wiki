@@ -80,8 +80,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 - 27/03 - 29/04: Completed 15/64 OMs, enabled 150 ish TCs, 3-4 OMs completed per week
 - [Completed] Blocker ticker https://github.com/esbmc/esbmc/issues/989: ~~2-3 weeks to support Templates and resolve this umbrella ticker~~
   * Original Estimate: upto 3w, Actually Logged: 2w4d (see timestamps of the comments in issue 989)
-- [30 Jun 2023] Remaining OMs: 30 OMs to fix. 
-  * Estimate: expected approximately 10 weeks to finish all of them based on the previous development speed approximation
+- 30/06: Completed 42/64 Remaining 22 OMs to fix. 
 
 ## CUDA verification progress tracking: 
 |LOC|OM file name|Status|Remarks|Issues Logged|PRs (fixes)|
