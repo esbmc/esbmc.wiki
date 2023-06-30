@@ -11,7 +11,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 ## Workload estimate and progress tracking: 
 |LOC|OM file name|Status|Remarks|Issues Logged|PRs (fixes)|
 |---|---|---|---|---|---|
-|2845|./string|$\textcolor{orange}{\textsf{WIP}}$|Parse errors and frontend extensions for more complicated code structures|[Issue832](https://github.com/esbmc/esbmc/issues/832), [PR989](https://github.com/esbmc/esbmc/issues/989)(large feature, a main blocker, WIP), [Issue991](https://github.com/esbmc/esbmc/issues/991)(2x issues) |[PR988](https://github.com/esbmc/esbmc/pull/988)|
+|2845|./string|$\textcolor{orange}{\textsf{WIP}}$|Parse errors and frontend extensions for more complicated code structures|[Issue832](https://github.com/esbmc/esbmc/issues/832), [Issue991](https://github.com/esbmc/esbmc/issues/991)(2x issues) |[PR988](https://github.com/esbmc/esbmc/pull/988)|
 |2300|./algorithm|||||
 |1879|./map|||||
 |1541|./list|||||
