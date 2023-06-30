@@ -48,16 +48,16 @@ sed 's/ \+/,/g' output.txt > output.csv
 |59|./typeinfo|||||
 |53|./new|$\textcolor{green}{\textsf{Done}}$|Fixes applied in OM, resolved conversion errors in frontend|[Issue987](https://github.com/esbmc/esbmc/issues/987)|[PR995](https://github.com/esbmc/esbmc/pull/995)|
 |45|./csignal|||||
-|40|./systemc/communication/sc_signal_ports.h|||||
-|35|./systemc.h|||||
+|40|./systemc/communication/sc_signal_ports.h|Skipped|Not being used in our benchmarks|-|-|
+|35|./systemc.h|Skipped|-|-|-|
 |35|./ciso646|||||
 |34|./float.h|||||
-|33|./systemc/kernel/sc_module.h|||||
-|31|./systemc/communication/sc_signal.h|||||
+|33|./systemc/kernel/sc_module.h|Skipped|Not being used in our benchmarks|-|-|
+|31|./systemc/communication/sc_signal.h|Skipped|Not being used in our benchmarks|-|-|
 |30|./iostream|||||
 |29|./cstdarg|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR943](https://github.com/esbmc/esbmc/pull/943)|
 |28|./definitions.h|$\textcolor{green}{\textsf{Done}}$|Fixed parse errors|small fix, no issues raised|[PR958](https://github.com/esbmc/esbmc/pull/958)|
-|27|./systemc/kernel/sc_sensitive.h|||||
+|27|./systemc/kernel/sc_sensitive.h|Skipped|Not being used in our benchmarks|-|-|
 |27|./csetjmp|||||
 |23|./clocale|||||
 |20|./iomanip|$\textcolor{green}{\textsf{Done}}$|No fixes required|N/A|[PR973](https://github.com/esbmc/esbmc/pull/973)|
@@ -67,10 +67,10 @@ sed 's/ \+/,/g' output.txt > output.csv
 |15|./climits|||||
 |15|./cerrno|||||
 |13|./libstl.cpp|||||
-|12|./systemc/communication/sc_clock.h|||||
+|12|./systemc/communication/sc_clock.h|skipped|Not being used in our benchmarks|-|-|
 |10|./file.txt|||||
 |9|./OM_compiler_defs.h|||||
-|8|./systemc/kernel/sc_wait.h|||||
+|8|./systemc/kernel/sc_wait.h|skipped|Not being used in our benchmarks|-|-|
 |6|./unistd.h|||||
 |1|./.vimrc_local.vim|||||
 |1|./string.h|||||
