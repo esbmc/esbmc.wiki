@@ -19,6 +19,9 @@ ESBMC v7 supports the following C++ features:
        * Base initialization for the most-derivied class
        * Order of destruction in case of object composition (part-whole relationship)
 
+- exception handling:
+   * try-catch, throw
+
 # Features WIP:
 - Fixing our OMs for STL libraries
    * See guidelines: https://github.com/esbmc/esbmc/wiki/Guidelines-for-Fixing-Operational-Models-(OM)-in-ESBMC
