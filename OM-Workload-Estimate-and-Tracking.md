@@ -104,3 +104,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 |138|./host_defines.h|No need to fix||||
 |9|./curand_precalc.h|No need to fix||||
 |1|./builtin_types.h|No need to fix||||
+
+CUDA OM issues:
+- https://github.com/esbmc/esbmc/issues/1126
+- https://github.com/esbmc/esbmc/issues/1176
