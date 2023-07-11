@@ -80,13 +80,13 @@ sed 's/ \+/,/g' output.txt > output.csv
 - 27/03 - 29/04: Completed 15/64 OMs, enabled 150 ish TCs, 3-4 OMs completed per week
 - [Completed] Blocker ticker https://github.com/esbmc/esbmc/issues/989: ~~2-3 weeks to support Templates and resolve this umbrella ticker~~
   * Original Estimate: upto 3w, Actually Logged: 2w4d (see timestamps of the comments in issue 989)
-- 30/06: Completed 40/64 OMs, 24 remain to fix. The remaining OMs are categorized below based on the size:   
+- 11/07: Completed 41/64 OMs, 23 remain to fix. The remaining OMs are categorized below based on the size:   
   * Group 1 with LOC > 1000: 
-    * string, algorithm, map, list, set, deque,vector
+    * string, algorithm, map, list, set​
   * Group 2 with 100 < LOC < 1000: 
-    * cstdlib, locale, iterator, valarray, tags, fstream, sstream, queue, numeric
+    * deque, vector, cstdlib, locale, iterator, functional, valarray, tags, fstream, cstdlib, sstream, queue, memory, numeric
   * Group 3 with LOC < 100: 
-    * stdlib.h, complex, stack, bitset, typeinfo
+    * complex, stack, bitset, typeinfo
 
 ## CUDA verification progress tracking: 
 |LOC|OM file name|Status|Remarks|Issues Logged|PRs (fixes)|
