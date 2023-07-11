@@ -62,14 +62,14 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 # Summary of Pass Rate in Each Test Suite: 
 | Test Suite | Pass Rate | Date | Remarks |
 | --- | --- | --- | --- |
-| `cpp` | 159/400, 36% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255612382/jobs/9495765459#step:12:36232)|
+| `cpp` | 312/444, 70% | 11/07/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5519775594/jobs/10065486849#step:6:29183)|
 | `inheritance_bringup`  | 14/15, 93.3% | 19/03/2023 | Skipped as the last TC is not passable even by the old esbmc-v2.1 |
 | `polymorphism_bringup` | 39/45, 86.7% | 19/03/2023 | 1x TC failure is caused by [issue 938](https://github.com/esbmc/esbmc/issues/938). 2x TC failures are caused by [issue 940](https://github.com/esbmc/esbmc/issues/940). The remaining failures are skipped as they are not passable even by the old esbmc-v2.1 |
-| `stream` | 39/104, 38% | 28/04/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5180085011/jobs/9333800731#step:12:9103)|
-|`string` | 38/271, 14% | 05/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5180082511/jobs/9333795488#step:12:36229) |
-|`cbmc` | 102/112, 91% | 13/06/2023 | This suite contains 'Template_XXX' TCs only. Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255614468/jobs/9495769455#step:12:691) |
-|`gcc-template-tests` | 93/105, 89% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255617205/jobs/9495775536#step:12:783) - apart from `arg6`, `const1`, `spec26`, `union1` and `vtable1`, the remaining failed TCs are not passable by v2.1|
-|`template` | 81/97, 84% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5255621159/jobs/9495784419#step:12:2190) - apart from `template_1/2`, the remaining failed TCs are either OM dependent or not passable by v2.1|
+| `stream` | 103/147, 70% | 11/07/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5519778630/jobs/10065494673#step:6:8498)|
+|`string` | 81/314, 26% | 11/07/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5519781195/jobs/10065500524#step:6:34292) |
+|`cbmc` | 119/120, 9% | 11/07/2023 | This suite contains 'Template_XXX' TCs only. Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5519783478/jobs/10065506571#step:6:310) The failed TC is covered by https://github.com/esbmc/esbmc/issues/940|
+|`gcc-template-tests` | 104/113, 92% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5519787714/jobs/10065517482#step:6:665) - apart from `arg6`, `const1`, `spec26`, `union1` and `vtable1`, the remaining failed TCs are not passable by v2.1|
+|`template` | 93/107, 87% | 11/07/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5519790846/jobs/10065523560#step:6:2102) - the remaining failed TCs are either OM dependent or not passable by v2.1|
 
 
 The following lines are used to fix the TCs, and added here for future reference: 
