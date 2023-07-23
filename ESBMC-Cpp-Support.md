@@ -96,4 +96,7 @@ for path in Path('./').rglob('test.desc'):
 # Tracking Error Signatures for esbmc-cpp/cpp test suite:
 Since we've added the support for most of the key features, most, if not all, errors are of the type `PARSE ERRORS` in our OMs for STL test suites. There's no need to track parse errors for those test suites. See section `Summary of Pass Rate in Each Test Suite` for the most up-to-date pass rate. 
 
+# Build LLVM from source:
+Using a debug build of clang greatly helps debugging the clang-based C++ converter in ESBMC. 
+See Rafael's guide in https://github.com/esbmc/esbmc/wiki/Windows-Build#llvm
 
