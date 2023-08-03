@@ -30,7 +30,6 @@ ESBMC v7 supports the following C++ features:
 # Backlog:
 Issues are listed from high to low priority in each subsection: 
 - Feature issues: 
-  * [Template - umbrella issue] https://github.com/esbmc/esbmc/issues/989
   * [Order of ctor/dtor - umbrella issue] https://github.com/esbmc/esbmc/issues/940
   * [dangling pointer] https://github.com/esbmc/esbmc/issues/894 
   * [zero initialization] https://github.com/esbmc/esbmc/issues/1103 
