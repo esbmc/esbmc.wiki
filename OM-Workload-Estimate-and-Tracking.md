@@ -78,7 +78,7 @@ sed 's/ \+/,/g' output.txt > output.csv
 
 
 - 27/03 - 29/04: Completed 15/64 OMs, enabled 150 ish TCs, 3-4 OMs completed per week
-- [Completed] Blocker ticker https://github.com/esbmc/esbmc/issues/989: ~~2-3 weeks to support Templates and resolve this umbrella ticker~~
+- [Completed] Blocker ticket https://github.com/esbmc/esbmc/issues/989: ~~2-3 weeks to support Templates and resolve this umbrella ticker~~
   * Original Estimate: upto 3w, Actually Logged: 2w4d (see timestamps of the comments in issue 989)
 - 11/07: Completed 41/64 OMs, 23 remain to fix. The remaining OMs are categorized below based on the size:   
   * Group 1 with LOC > 1000: 
