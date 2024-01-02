@@ -51,6 +51,7 @@
   - [Scoping and Declarations](https://docs.soliditylang.org/en/v0.8.23/control-structures.html#scoping-and-declarations) 🟩⚠️
   - [Call a zero-initialized variable of internal function type](https://ethereum.stackexchange.com/questions/47009/call-a-zero-initialized-variable-of-internal-function-type) ⚠️ 
     - Another vulnerability type (**0x51**)
+- [Function Modifiers](https://docs.soliditylang.org/en/v0.8.23/structure-of-a-contract.html#function-modifiers) 🟧
 
 ## Known Bugs
 - Inheritance. Completely broken.
