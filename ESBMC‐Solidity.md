@@ -55,6 +55,7 @@
 
 ## Known Bugs
 - Inheritance. Completely broken.
+- Incomplete message output related to struct. (e.g. Assertion `struct.id == 1` failed is reported as `struct. == 1`)
 - [out-of-bounds Bytes](https://docs.soliditylang.org/en/v0.8.23/control-structures.html#panic-via-assert-and-error-via-require) (**0x32**) 🟧⚠️
 - (need investigation) We did not implement the rollback features in Solidity. Will it affect the verification result?
 
