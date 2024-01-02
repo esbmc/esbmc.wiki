@@ -28,8 +28,8 @@
   - [Time Units](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#time-units) 🟧
     - Maybe 🟩. I am just not sure what they should be converted to.
   - [Block and Transaction Properties](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#block-and-transaction-properties) 🟩⚠️
-  - Can be regarded as built-in variables which should be preloaded before parsing (?)
-  - the value of these built-in properties should be **non-deterministic**. However, might construct an interface to allow user-defined in the future.
+    - Can be regarded as built-in variables which should be preloaded before parsing (?)
+    - the value of these built-in properties should be **non-deterministic**. However, might construct an interface to allow user-defined value in the future.
   - [ABI Encoding and Decoding Functions](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#abi-encoding-and-decoding-functions) 🟧⚠️
   - [Members of bytes](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#members-of-bytes) 🟥
     - `byte.concat`
