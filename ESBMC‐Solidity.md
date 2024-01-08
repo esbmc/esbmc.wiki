@@ -53,6 +53,7 @@
     - Another vulnerability type (**0x51**)
 - [Function Modifiers](https://docs.soliditylang.org/en/v0.8.23/structure-of-a-contract.html#function-modifiers) 🟧
 - Interface ❔⚠️
+- Abstract ❔⚠️
 - Keywords
   - delete
   - super
