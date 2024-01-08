@@ -68,3 +68,4 @@
 - [cprover: Background Concepts](https://diffblue.github.io/cbmc//background-concepts.html)
 - [ESBMC-solidity: an SMT-based model checker for solidity smart contracts](https://ssvlab.github.io/lucasccordeiro/papers/icse2022.pdf)
 - [ESBMC Document](http://esbmc.org)
+- [solidity/docs at develop · ethereum/solidity](https://github.com/ethereum/solidity/tree/develop/docs)
