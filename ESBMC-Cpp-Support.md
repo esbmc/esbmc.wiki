@@ -4,7 +4,6 @@ ESBMC v7 supports the following C++ features:
 - new and delete operators
 - constructors and destructors
 - lvalue reference
-- (rvalue) temporary
 - template
    * [x] Umbrella issue: https://github.com/esbmc/esbmc/issues/989 (original estimate 2-3 weeks, logged 2.5 weeks)
      
@@ -18,6 +17,8 @@ ESBMC v7 supports the following C++ features:
        * Virtual destructor 
        * Base initialization for the most-derivied class
        * Order of destruction in case of object composition (part-whole relationship)
+
+- Move semantics and rvalue reference
 
 - exception handling:
    * [ ] try-catch, throw
