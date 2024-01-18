@@ -3,6 +3,7 @@
 - 🟥: Hard
 - ⚠️: Important, highest priority. Because they are commonly seen in real-world smart contracts.
 - ❔: Not sure
+- ~~AA~~: Supported
 
 ## Frontend Construction
 
@@ -19,10 +20,7 @@
     - `.selector` ❔
 - [Events](https://docs.soliditylang.org/en/v0.8.23/abi-spec.html#events)❔⚠️
   - I would say it is 🟩, because it does not really affect the verification, only outputting logs. Maybe just parse it and do nothing
-- [Errors](https://docs.soliditylang.org/en/v0.8.23/abi-spec.html#errors)🟩⚠️
-  - `ErrorDefinition`: an empty function
-  - `revert`: ==`require(false)`
-  - `require(bool condition, string memory message)`
+- ~~[Errors](https://docs.soliditylang.org/en/v0.8.23/abi-spec.html#errors)🟩⚠️~~
 - [Units and Globally Available Variables](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#units-and-globally-available-variables)
   - [Ether Units](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#ether-units) 🟧
   - [Time Units](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#time-units) 🟧
