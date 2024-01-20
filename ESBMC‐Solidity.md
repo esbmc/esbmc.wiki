@@ -21,6 +21,7 @@
 - [Events](https://docs.soliditylang.org/en/v0.8.23/abi-spec.html#events)❔⚠️
   - I would say it is 🟩, because it does not really affect the verification, only outputting logs. Maybe just parse it and do nothing
 - ~~[Errors](https://docs.soliditylang.org/en/v0.8.23/abi-spec.html#errors)🟩⚠️~~
+  - ❔Do we need to implement roll back❔
 - [Units and Globally Available Variables](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#units-and-globally-available-variables)
   - [Ether Units](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#ether-units) 🟧
   - [Time Units](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#time-units) 🟧
