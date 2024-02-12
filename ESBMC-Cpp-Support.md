@@ -32,8 +32,8 @@ ESBMC v7 supports the following C++ features:
 Issues are listed from high to low priority in each subsection: 
 - Feature issues: 
   * [Order of ctor/dtor - umbrella issue] https://github.com/esbmc/esbmc/issues/940
-  * [dangling pointer] https://github.com/esbmc/esbmc/issues/894 
-  * [zero initialization] https://github.com/esbmc/esbmc/issues/1103 
+  * [x] [dangling pointer] https://github.com/esbmc/esbmc/issues/894 
+  * [x] [zero initialization] https://github.com/esbmc/esbmc/issues/1103 
   * [Corner cases]:
     * [vtable setup for class template] https://github.com/esbmc/esbmc/issues/1127
     * [unamed union ctor] https://github.com/esbmc/esbmc/issues/1128
