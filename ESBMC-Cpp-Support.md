@@ -19,7 +19,7 @@ ESBMC v7 supports the following C++ features:
        * Base initialization for the most-derivied class
        * Order of destruction in case of object composition (part-whole relationship)
 
-- (TODO) Move semantics and rvalue reference
+- Move semantics: Move Constructor, Move assignment operator.
 
 - (TODO) Exception handling:
    * [ ] try-catch, throw
