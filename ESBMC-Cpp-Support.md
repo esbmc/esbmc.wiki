@@ -62,7 +62,7 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 # Summary of Pass Rate in Each Test Suite: 
 | Test Suite | Pass Rate | Date | Remarks |
 | --- | --- | --- | --- |
-| `cpp` | 248/370, 67.02% | 11/02/2024 | Last run: [result link](https://github.com/esbmc/esbmc/actions/runs/7864366624/job/21456033077#step:6:29183)|
+| `cpp` | 281/374, 75.13% | 19/02/2024 | Last run: [result link](https://github.com/esbmc/esbmc/actions/runs/7957665083)|
 | `inheritance_bringup`  | 14/15, 93.3% | 19/03/2023 | Skipped as the last TC is not passable even by the old esbmc-v2.1 |
 | `polymorphism_bringup` | 39/45, 86.7% | 19/03/2023 | 1x TC failure is caused by [issue 938](https://github.com/esbmc/esbmc/issues/938). 2x TC failures are caused by [issue 940](https://github.com/esbmc/esbmc/issues/940). The remaining failures are skipped as they are not passable even by the old esbmc-v2.1 |
 |`cbmc` | 119/120, 99% | 11/07/2023 | This suite contains 'Template_XXX' TCs only. Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5519783478/jobs/10065506571#step:6:310) The failed TC is covered by https://github.com/esbmc/esbmc/issues/940|
