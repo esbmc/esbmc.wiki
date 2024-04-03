@@ -1,11 +1,19 @@
 # Supported features: 
 ESBMC v7 supports the following C++ features:
 - Class
-- new and delete operators
+- C++ New and Delete: Dangling pointer, Double delete and Mismatched operators
 - constructors and destructors
 - lvalue reference
 - rvalue reference
 - Move semantics: Move constructor, Move assignment operator.
+- C++ OM fixed: string_view, algorithm, vector, Typeinfo, iterator, string, queue, numeric, set
+- Standard lib: <type_traits>
+- Improved references and Temporary object
+- New Clang node
+   * DefaultInit Expr
+   * sizeof Expr
+   * C++ 11 nullptr_t Expr
+   * C++ 17 variable template declarations
 - template
    * [x] Umbrella issue: https://github.com/esbmc/esbmc/issues/989 (original estimate 2-3 weeks, logged 2.5 weeks)
      
@@ -31,15 +39,15 @@ ESBMC v7 supports the following C++ features:
 # Backlog:
 Issues are listed from high to low priority in each subsection: 
 - Feature issues: 
-  * [Order of ctor/dtor - umbrella issue] https://github.com/esbmc/esbmc/issues/940
-  * [x] [dangling pointer] https://github.com/esbmc/esbmc/issues/894 
-  * [x] [zero initialization] https://github.com/esbmc/esbmc/issues/1103 
+  * [] [Order of ctor/dtor - umbrella issue] https://github.com/esbmc/esbmc/issues/940
+  * [x] ~~[dangling pointer] https://github.com/esbmc/esbmc/issues/894~~ 
+  * [x] ~~[zero initialization] https://github.com/esbmc/esbmc/issues/1103~~ 
   * [Corner cases]:
-    * [vtable setup for class template] https://github.com/esbmc/esbmc/issues/1127
-    * [unamed union ctor] https://github.com/esbmc/esbmc/issues/1128
-    * [function as non-type parameter] https://github.com/esbmc/esbmc/issues/1129
-  * [formalisation dynamic alloc] https://github.com/esbmc/esbmc/issues/825
-  * [new] https://github.com/esbmc/esbmc/issues/924
+    * [] [vtable setup for class template] https://github.com/esbmc/esbmc/issues/1127
+    * [x] ~~[unamed union ctor] https://github.com/esbmc/esbmc/issues/1128~~
+    * [] [function as non-type parameter] https://github.com/esbmc/esbmc/issues/1129
+  * [x] ~~[formalisation dynamic alloc] https://github.com/esbmc/esbmc/issues/825~~
+  * [x] ~~[new] https://github.com/esbmc/esbmc/issues/924~~
   
 - OM issues:
   * [OM simplification] https://github.com/esbmc/esbmc/issues/965
