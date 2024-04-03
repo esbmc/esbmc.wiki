@@ -73,7 +73,7 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 |`algorithm` | 0/144, 0% | 03/08/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748267716)|
 |`deque` | 38/43, 88% | 03/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748279315)|
 |`list` | 47/72, 65% | 03/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748287756)|
-|`map` | 0/47, 0% | 03/08/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748293876)|
+|`map` | 36/47, 76% | 03/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748293876)|
 |`multimap` | 31/47, 66% | 03/08/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748309756)|
 |`multiset` | 8/43, 18% | 01/03/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748314369)|
 |`priority_queue` | 9/15, 60% | 01/03/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748324357)|
