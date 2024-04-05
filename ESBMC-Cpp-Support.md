@@ -87,7 +87,7 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 |`priority_queue` | 13/15, 87% | 05/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748324357)|
 |`set` | 29/48, 60% | 01/03/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748331312)|
 |`stack` | 12/14, 85% | 03/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748338676)|
-|`vector` | 126/146, 86% | 01/03/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748346040)|
+|`vector` | 126/146, 86% | 05/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748346040)|
 |`try_catch` | 0/81, 0% | 03/08/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748354688)|
 
 
