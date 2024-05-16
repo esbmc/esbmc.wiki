@@ -76,19 +76,19 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 |`cbmc` | 119/120, 99% | 11/07/2023 | This suite contains 'Template_XXX' TCs only. Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5519783478/jobs/10065506571#step:6:310) The failed TC is covered by https://github.com/esbmc/esbmc/issues/940|
 |`gcc-template-tests` | 104/113, 92% | 13/06/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5519787714/jobs/10065517482#step:6:665) - apart from `arg6`, `const1`, `spec26`, `union1` and `vtable1`, the remaining failed TCs are not passable by v2.1|
 |`template` | 17/26, 65% | 05/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5519790846/jobs/10065523560#step:6:2102) - the remaining failed TCs are either OM dependent or not passable by v2.1|
-| `stream` | 28/66, 42% | 05/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748222075)|
+| `stream` | 57/65, 88% | 16/05/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748222075)|
 |`string` | 206/233, 88% | 03/04/2024 | Last run: [result link](https://github.com/XLiZHI/esbmc/actions/runs/7958289776) |
-|`algorithm` | 100/145, 69% | 03/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748267716)|
+|`algorithm` | 134/168, 80% | 16/05/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748267716)|
 |`deque` | 38/43, 88% | 03/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748279315)|
 |`list` | 47/72, 65% | 03/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748287756)|
-|`map` | 36/47, 76% | 03/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748293876)|
-|`multimap` | 39/45, 87% | 05/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748309756)|
+|`map` | 38/47, 81% | 16/05/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748293876)|
+|`multimap` | 41/45, 91% | 16/05/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748309756)|
 |`multiset` | 8/43, 18% | 01/03/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748314369)|
 |`priority_queue` | 13/15, 87% | 05/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748324357)|
 |`set` | 29/48, 60% | 01/03/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748331312)|
 |`stack` | 12/14, 85% | 03/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748338676)|
-|`vector` | 126/146, 86% | 05/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748346040)|
-|`try_catch` | 0/81, 0% | 03/08/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748354688)|
+|`vector` | 133/149, 89% | 16/05/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748346040)|
+|`try_catch` | 65/83, 78% | 16/05/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748354688)|
 
 
 The following lines are used to fix the TCs, and added here for future reference: 
