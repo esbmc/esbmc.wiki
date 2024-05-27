@@ -88,7 +88,7 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 |`set` | 29/48, 60% | 01/03/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748331312)|
 |`stack` | 12/14, 85% | 03/04/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748338676)|
 |`vector` | 133/149, 89% | 16/05/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748346040)|
-|`try_catch` | 65/83, 78% | 16/05/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748354688)|
+|`try_catch` | 67/83, 80% | 16/05/2023 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748354688)|
 
 
 The following lines are used to fix the TCs, and added here for future reference: 
