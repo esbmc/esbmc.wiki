@@ -29,7 +29,7 @@ ESBMC v7 supports the following C++ features:
        * Order of destruction in case of object composition (part-whole relationship)
 
 - (TODO) Exception handling:
-   * [ ] try-catch, throw
+   * [x] try-catch, throw
 
 # Features WIP:
 - Fixing our OMs for STL libraries
