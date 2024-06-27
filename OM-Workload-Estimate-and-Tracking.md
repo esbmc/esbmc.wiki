@@ -94,6 +94,13 @@ sed 's/ \+/,/g' output.txt > output.csv
     * ~~deque~~, ~~vector~~, ~~cstdlib~~, locale, ~~iterator~~, ~~functional~~, valarray, fstream, ~~cstdlib~~, sstream, ~~queue~~, ~~memory~~, ~~numeric~~
   * Group 3 with LOC < 100: 
     * ~~complex~~, ~~stack~~, bitset, ~~typeinfo~~
+- 27/06/2024: Completed 63/64 OMs, 1 remain to fix. The remaining OMs are categorized below based on the size:   
+  * Group 1 with LOC > 1000: 
+    * ~~string~~, ~~algorithm~~, ~~map~~, ~~list~~, ~~set~~​
+  * Group 2 with 100 < LOC < 1000: 
+    * ~~deque~~, ~~vector~~, ~~cstdlib~~, locale, ~~iterator~~, ~~functional~~, ~~valarray~~, ~~fstream~~, ~~cstdlib~~, ~~sstream~~, ~~queue~~, ~~memory~~, ~~numeric~~
+  * Group 3 with LOC < 100: 
+    * ~~complex~~, ~~stack~~, ~~bitset~~, ~~typeinfo~~
 
 ## CUDA verification progress tracking: 
 |LOC|OM file name|Status|Remarks|Issues Logged|PRs (fixes)|
