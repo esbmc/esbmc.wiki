@@ -18,7 +18,7 @@
   - [Function Types Members](https://docs.soliditylang.org/en/v0.8.23/types.html#function-types)❔
     - `.address` 🟩⚠️
     - `.selector` ❔
-- [Events](https://docs.soliditylang.org/en/v0.8.23/abi-spec.html#events)❔⚠️
+- ~~[Events](https://docs.soliditylang.org/en/v0.8.23/abi-spec.html#events)❔⚠️~~
   - I would say it is 🟩, because it does not really affect the verification, only outputting logs. Maybe just parse it and do nothing
 - ~~[Errors](https://docs.soliditylang.org/en/v0.8.23/abi-spec.html#errors)🟩⚠️~~
   - ❔Do we need to implement roll back❔
@@ -29,7 +29,7 @@
   - [Block and Transaction Properties](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#block-and-transaction-properties) 🟩⚠️
     - Can be regarded as built-in variables which should be preloaded before parsing (?)
     - the value of these built-in properties should be **non-deterministic**. However, might construct an interface to allow user-defined value in the future.
-  - [ABI Encoding and Decoding Functions](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#abi-encoding-and-decoding-functions) 🟧⚠️
+  - ~~[ABI Encoding and Decoding Functions](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#abi-encoding-and-decoding-functions) 🟧⚠️~~
   - [Members of bytes](https://docs.soliditylang.org/en/v0.8.23/units-and-global-variables.html#members-of-bytes) 🟥
     - `byte.concat`
     - `byte.length`
