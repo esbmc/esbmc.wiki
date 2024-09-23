@@ -1,5 +1,3 @@
-# Implementing a New SMT Theory in ESBMC
-
 This guide outlines the steps to integrate a new SMT theory into ESBMC. Throughout the tutorial, we will use the QF_AUFLIRA theory as an example.
 
 ## Steps to Follow
