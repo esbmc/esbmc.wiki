@@ -70,25 +70,25 @@ egrep "VERIFICATION FAILED|VERIFICATION SUCCESSFUL" * -rn | rev | cut -d ':' -f 
 # Summary of Pass Rate in Each Test Suite: 
 | Test Suite | Pass Rate | Date | Remarks |
 | --- | --- | --- | --- |
-| `cpp` | 330/376, 87.76% | 24/06/2024 | Last run: [result link](https://github.com/esbmc/esbmc/actions/runs/9636043814)|
+| `cpp` | 333/376, 88.56% | 24/06/2024 | Last run: [result link](https://github.com/esbmc/esbmc/actions/runs/9636043814)|
 | `inheritance_bringup`  | 14/15, 93.3% | 24/06/2024 | Skipped as the last TC is not passable even by the old esbmc-v2.1 |
 | `polymorphism_bringup` | 39/45, 86.7% | 24/06/2024 | 1x TC failure is caused by [issue 938](https://github.com/esbmc/esbmc/issues/938). 2x TC failures are caused by [issue 940](https://github.com/esbmc/esbmc/issues/940). The remaining failures are skipped as they are not passable even by the old esbmc-v2.1 |
 |`cbmc` | 119/120, 99% | 24/06/2024 | This suite contains 'Template_XXX' TCs only. Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5519783478/jobs/10065506571#step:6:310) The failed TC is covered by https://github.com/esbmc/esbmc/issues/940|
 |`gcc-template-tests` | 26/32, 81.25% | 24/06/2024 | Last run: [result link](https://github.com/esbmc/esbmc/actions/runs/9636043814) - apart from `arg6`, `const1`, `spec26`, `union1` and `vtable1`, the remaining failed TCs are not passable by v2.1|
 |`template` | 17/27, 62.96% | 24/06/2024 | Last run: [result link](https://github.com/esbmc/esbmc/actions/runs/9636043814) - the remaining failed TCs are either OM dependent or not passable by v2.1|
-| `stream` | 56/65, 86.15% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748222075)|
+| `stream` | 57/65, 86.15% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748222075)|
 |`string` | 206/233, 88% | 24/06/2024 | Last run: [result link](https://github.com/XLiZHI/esbmc/actions/runs/7958289776) |
-|`algorithm` | 134/168, 80% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748267716)|
+|`algorithm` | 135/168, 80% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748267716)|
 |`deque` | 38/43, 88% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748279315)|
 |`list` | 47/72, 65% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748287756)|
 |`map` | 38/47, 81% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748293876)|
 |`multimap` | 41/45, 91% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748309756)|
 |`multiset` | 8/43, 18% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748314369)|
 |`priority_queue` | 13/15, 87% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748324357)|
-|`set` | 29/48, 60% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748331312)|
+|`set` | 30/48, 62% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748331312)|
 |`stack` | 12/14, 85% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748338676)|
 |`vector` | 133/149, 89% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748346040)|
-|`try_catch` | 67/83, 80% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748354688)|
+|`try_catch` | 73/83, 88% | 24/06/2024 | Last run: [result link](https://github.com/kunjsong01/esbmc/actions/runs/5748354688)|
 
 
 The following lines are used to fix the TCs, and added here for future reference: 
