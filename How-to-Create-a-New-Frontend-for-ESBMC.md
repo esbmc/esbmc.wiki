@@ -8,9 +8,9 @@ This documentation concisely guides the development of a new frontend for ESBMC,
 
 **4. Required Implementation Files:** In the case of integrating a new language, you'll likely need to mirror the file structure and functionality of the existing C/C++ frontend. Specifically, you should implement the following key files:
 
-* clang_c_language: Handles language-specific operations and the integration with ESBMC's core analysis engine.
-* clang_c_convert: Converts AST nodes into GOTO instructions.
-* clang_c_adjust: Performs final adjustments on the GOTO program, ensuring it conforms to the desired execution model and constraints.
+* _clang_c_language:_ Handles language-specific operations and the integration with ESBMC's core analysis engine.
+* _clang_c_convert:_ Converts AST nodes into GOTO instructions.
+* _clang_c_adjust:_ Performs final adjustments on the GOTO program, ensuring it conforms to the desired execution model and constraints.
 
 **5. Additional Considerations**
 
