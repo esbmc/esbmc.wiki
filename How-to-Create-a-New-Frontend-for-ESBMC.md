@@ -14,10 +14,10 @@ This documentation concisely guides the development of a new frontend for ESBMC,
 
 **5. Additional Considerations**
 
-* Build System: Ensure your new frontend is included in the CMake build system. You must modify CMakeLists.txt to register the new language and its dependencies.
+* _Build System:_ Ensure your new frontend is included in the CMake build system. You must modify CMakeLists.txt to register the new language and its dependencies.
 
-* Solvers: ESBMC supports multiple SMT solvers (e.g., Z3, Boolector), so make sure your frontend generates GOTO programs compatible with these backends.
-* Testing: Once implemented, extensive testing is required. You can leverage ESBMC’s existing regression test suite to verify the correctness of the GOTO generation and validation processes.
+* _Solvers:_ ESBMC supports multiple SMT solvers (e.g., Z3, Boolector), so make sure your frontend generates GOTO programs compatible with these backends.
+* _Testing:_ Once implemented, extensive testing is required. You can leverage ESBMC’s existing regression test suite to check the correctness of the GOTO generation and validation processes.
 
 **6. Development Resources**
 
