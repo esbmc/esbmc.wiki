@@ -1,4 +1,4 @@
-This documentation concisely guides the development of a new frontend for ESBMC, the Efficient SMT-Based Model Checker.
+This documentation guides the development of a new frontend for ESBMC, the Efficient SMT-Based Model Checker.
 
 **1. No Centralized AST-to-GOTO Translation:** ESBMC does not rely on a "central" file to receive an Abstract Syntax Tree (AST) and convert it to a GOTO program. This is because the GOTO intermediate representation does not follow a fixed grammar. Instead, GOTO is generated dynamically during the compilation process. The translation is tightly integrated with the processing steps.
 
