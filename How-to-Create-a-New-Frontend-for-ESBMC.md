@@ -53,9 +53,9 @@ __ESBMC_main (__ESBMC_main):
 
 Note that the Jimple frontend has an [entry point](https://github.com/esbmc/esbmc/blob/master/src/jimple-frontend/jimple-converter.cpp) to convert to GOTO, which can serve as an example.
 
-Here is an example of how to convert an AST from a file (in the case of Jimple there is only one class per file): https://github.com/esbmc/esbmc/blob/master/src/jimple-frontend/AST/jimple_file.cpp#L108-L170
+Here is an example of how to convert an AST from a file (in the case of Jimple there is only one class per file): [example](https://github.com/esbmc/esbmc/blob/master/src/jimple-frontend/AST/jimple_file.cpp#L108-L170).
 
-**2. Main Interface – languaget:** The key interface to handle source file processing and GOTO program generation is the [`languaget` class] (https://github.com/esbmc/esbmc/blob/82b3069a567dafd299f7f0d3916388a0c5cedb06/src/util/language.h#L15). Every frontend in ESBMC, including C/C++, Python, and Jimple, implements this interface. When creating a new frontend, you'll need to develop your implementation of this interface to handle the input language and generate the corresponding GOTO program.
+**2. Main Interface – languaget:** The key interface to handle source file processing and GOTO program generation is the [`languaget`] (https://github.com/esbmc/esbmc/blob/82b3069a567dafd299f7f0d3916388a0c5cedb06/src/util/language.h#L15) class. Every frontend in ESBMC, including C/C++, Python, and Jimple, implements this interface. When creating a new frontend, you'll need to develop your implementation of this interface to handle the input language and generate the corresponding GOTO program.
 
 **3. Using ASTs from Other Frontends:** If your new frontend involves generating an AST (Abstract Syntax Tree), reviewing the existing implementations of the [Python](https://github.com/esbmc/esbmc/tree/82b3069a567dafd299f7f0d3916388a0c5cedb06/src/python-frontend) and [Jimple](https://github.com/esbmc/esbmc/tree/82b3069a567dafd299f7f0d3916388a0c5cedb06/src/jimple-frontend) frontends might be helpful. These provide examples of translating AST nodes to GOTO instructions within ESBMC. For reference, see the [Jimple Frontend Pull Request](https://github.com/esbmc/esbmc/pull/503).
 
