@@ -1,6 +1,6 @@
 This documentation guides the development of a new frontend for ESBMC, the Efficient SMT-Based Model Checker.
 
-**1. No Centralized AST-to-GOTO Translation:** ESBMC does not rely on a "central" file to receive an Abstract Syntax Tree (AST) and convert it to a GOTO program. This is because the GOTO intermediate representation does not follow a fixed grammar; GOTO is generated during compilation. The translation is tightly integrated with the processing steps. You can see below an example of an AST using the JSON format:
+**1. No Centralized AST-to-GOTO Translation:** ESBMC does not rely on a "central" file to receive an Abstract Syntax Tree (AST) and convert it to a GOTO program. This is because the GOTO intermediate representation does not follow a fixed grammar; GOTO is generated during compilation. The translation is tightly integrated with the processing steps. You can see below an example of an AST node (`x:int = 10`) using the JSON format:
 
 ```json
 {
