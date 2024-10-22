@@ -41,7 +41,7 @@ This documentation guides the development of a new frontend for ESBMC, the Effic
 }
 ```
 
-You can find below the GOTO representation of this AST:
+You can find below the GOTO representation of this AST (using the command `esbmc main.py --goto-functions-only`):
 
 ````C
 __ESBMC_main (__ESBMC_main):
