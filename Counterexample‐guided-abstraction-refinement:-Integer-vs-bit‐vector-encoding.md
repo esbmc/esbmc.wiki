@@ -214,7 +214,7 @@ Function VerifyProgram(c_program):
             # Step 8: Add assume statement to the original program to remove spurious counterexample
             updated_program = AddAssumeStatement(c_program, counterexample)
             
-            # Go back to Step 3 with the updated program
+            # Go back to Step 2 with the updated program
             VerifyProgram(updated_program)  # Re-run ESBMC with the updated program
     else:
         # Step 9: If verification succeeded, print success message
