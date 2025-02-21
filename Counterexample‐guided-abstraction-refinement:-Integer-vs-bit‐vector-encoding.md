@@ -1,4 +1,4 @@
-### Example 1: Verifying the Pythagorean Theorem
+### Example 1: Checking the Pythagorean Theorem
 
 Consider the following C program that resembles the Pythagorean theorem in mathematics:
 
