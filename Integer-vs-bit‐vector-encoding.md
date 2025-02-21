@@ -46,10 +46,133 @@ Violated property:
 VERIFICATION FAILED
 ````
 
+We can produce an executable test case to confirm this assertion violation as follows:
+
+````
+$ clang example1-test.c -o example1-test
+$ ./example1-test
+example1-test: example1-test.c:9: int main(): Assertion `(a * a) + (b * b) == (c * c)' failed.
+Aborted (core dumped)
+````
 
 * Bit-vector encoding makes it harder for SMT solvers to find counterexamples due to the complexity of bit-precise arithmetic at large bit-widths.
 * Integer encoding allows solvers to quickly refute the assertion by finding a simple counterexample (e.g., a = 1, b = 1, c = 2).
 * This demonstrates the impact of encoding choices on the efficiency of SMT-based verification tools.
+
+However, let's now consider that we have this C program:
+
+````C
+#include <assert.h>
+
+int main() {
+  int a = nondet_int();
+  int b = nondet_int();
+
+  __ESBMC_assume(a > 0 && b > 0);
+
+  assert((a + b) > 0);
+}
+````
+
+The bit-vector encoding produces this counterexample, which indicates an overflow:
+
+````
+[Counterexample]
+
+
+State 1 file example2.c line 4 column 3 function main thread 0
+----------------------------------------------------
+  a = 1442565055 (01010101 11111011 11001011 10111111)
+
+State 2 file example2.c line 5 column 3 function main thread 0
+----------------------------------------------------
+  b = 1103420819 (01000001 11000100 11011101 10010011)
+
+State 4 file example2.c line 9 column 3 function main thread 0
+----------------------------------------------------
+Violated property:
+  file example2.c line 9 column 3 function main
+  assertion (a + b) > 0
+  a + b > 0
+
+
+VERIFICATION FAILED
+````
+
+The integer encoding proves that this program is safe. To consider the overflow, we must explicitly add an assertion to check for that, as follows:
+
+````C
+#include <assert.h>
+#include <limits.h>  // For INT_MAX and INT_MIN
+
+int main() {
+  int a = nondet_int();
+  int b = nondet_int();
+
+  __ESBMC_assume(a > 0 && b > 0);
+
+  // Check for overflow before asserting the sum is positive
+  assert(a <= INT_MAX - b);  // This checks for potential overflow in a + b
+  assert((a + b) > 0);  // Check if the sum is greater than 0
+
+  return 0;
+}
+````
+
+The integer encoding now produces this counterexample:
+
+````
+[Counterexample]
+
+
+State 1 file example3.c line 5 column 3 function main thread 0
+----------------------------------------------------
+  a = 2147483647
+
+State 2 file example3.c line 6 column 3 function main thread 0
+----------------------------------------------------
+  b = 1
+
+State 4 file example3.c line 11 column 3 function main thread 0
+----------------------------------------------------
+Violated property:
+  file example3.c line 11 column 3 function main
+  assertion a <= INT_MAX - b
+  a <= 2147483647 - b
+
+
+VERIFICATION FAILED
+````
+
+We can write an executable test case to confirm this assertion violation:
+
+````
+#include <assert.h>
+#include <limits.h>  // For INT_MAX and INT_MIN
+
+int main() {
+  // Set a and b to values that trigger the assertion failure
+  int a = 2147483647;  // INT_MAX, the maximum value for a 32-bit integer
+  int b = 1;           // Small positive integer
+
+  // Check for overflow before asserting the sum is positive
+  // This assertion will fail since a = INT_MAX and b = 1
+  assert(a <= INT_MAX - b);  // Check for potential overflow in a + b
+
+  // This second assertion will not be reached due to the failure above
+  assert((a + b) > 0);  // Check if the sum is greater than 0
+
+  return 0;
+}
+````
+
+````
+$ clang example3-test.c -o example3-test
+$ ./example3-test
+example3-test: example3-test.c:11: int main(): Assertion `a <= INT_MAX - b' failed.
+Aborted (core dumped)
+````
+
 
 
 
