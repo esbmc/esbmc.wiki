@@ -16,7 +16,7 @@ This program verifies whether the values of a, b, and c satisfy the equation: a^
 
 ### SMT Solver Behavior
 
-If we use bit-vector encoding, most state-of-the-art SMT solvers struggle to find a model that refutes this assertion due to the complexity of bitwise operations on large integers. However, if we use integer encoding, the solver can efficiently find a counterexample, as shown below:
+If we use bit-vector encoding, most state-of-the-art SMT solvers struggle to find a model that refutes this assertion due to the large integers. However, if we use integer encoding, the solver can efficiently find a counterexample, as shown below:
 
 ````
 [Counterexample]
@@ -45,7 +45,7 @@ VERIFICATION FAILED
 ````
 
 
-* Bit-vector encoding makes it harder for SMT solvers to find counterexamples due to the complexity of bitwise arithmetic at large bit-widths.
+* Bit-vector encoding makes it harder for SMT solvers to find counterexamples due to the complexity of bit-precise arithmetic at large bit-widths.
 * Integer encoding allows solvers to quickly refute the assertion by finding a simple counterexample (e.g., a = 0, b = 0, c = 1).
 * This demonstrates the impact of encoding choices on the efficiency of SMT-based verification tools.
 
