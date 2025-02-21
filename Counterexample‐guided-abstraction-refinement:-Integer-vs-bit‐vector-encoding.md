@@ -57,7 +57,7 @@ Aborted (core dumped)
 
 ### Key Takeaways:
 
-* Bit-vector encoding makes it harder for SMT solvers to find counterexamples due to the complexity of bit-precise arithmetic at large bit-widths.
+* Bit-vector encoding makes it harder for SMT solvers to find counterexamples due to the bit-precise arithmetic at large bit-widths.
 * Integer encoding allows solvers to quickly refute the assertion by finding a simple counterexample (e.g., a = 1, b = 1, c = 2).
 * This demonstrates the impact of encoding choices on the efficiency of SMT-based verification tools.
 
