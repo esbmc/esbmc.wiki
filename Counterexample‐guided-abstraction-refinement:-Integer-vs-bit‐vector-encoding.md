@@ -175,6 +175,42 @@ example3-test: example3-test.c:11: int main(): Assertion `a <= INT_MAX - b' fail
 Aborted (core dumped)
 ````
 
+## Pseudocode
+
+````
+Function VerifyProgram(c_program):
+    # Step 1: Add assertions to check for arithmetic overflow
+    program_with_overflow_checks = AddOverflowAssertions(c_program)
+    
+    # Step 2: Invoke ESBMC with the options --z3, --ir, --fixedbv
+    esbmc_output = RunESBMC(program_with_overflow_checks, "--z3 --ir --fixedbv")
+    
+    # Step 3: Check if verification failed
+    if VerificationFailed(esbmc_output):
+        # Step 4: Extract counterexample from ESBMC output
+        counterexample = ExtractCounterexample(esbmc_output)
+        
+        # Step 5: Create an executable test case from the counterexample
+        test_case = CreateTestCase(counterexample)
+        
+        # Step 6: Compile and run the test case
+        result = RunTestCase(test_case)
+        
+        # Step 7: Check if the assertion is violated
+        if AssertionViolated(result):
+            # Verification is complete (counterexample is valid)
+            Print("Verification complete. Assertion violated.")
+        else:
+            # Step 8: Add assume statement to the original program to remove spurious counterexample
+            updated_program = AddAssumeStatement(c_program, counterexample)
+            
+            # Go back to Step 3 with the updated program
+            VerifyProgram(updated_program)  # Re-run ESBMC with the updated program
+    else:
+        # Step 9: If verification succeeded, print success message
+        Print("Verification succeeded.")
+````
+
 
 
 
