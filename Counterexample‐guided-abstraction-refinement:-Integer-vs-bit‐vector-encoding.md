@@ -177,6 +177,8 @@ Aborted (core dumped)
 
 ## Pseudocode
 
+We must explore a counterexample‐guided abstraction refinement as follows:
+
 ````
 Function VerifyProgram(c_program):
     # Step 1: Add assertions to check for arithmetic overflow
