@@ -1,3 +1,5 @@
+### Example 1
+
 Consider the following C program that resembles the Pythagorean theorem in mathematics:
 
 ````C
@@ -14,9 +16,7 @@ int main() {
 }
 ````
 
-This program verifies whether the values of a, b, and c satisfy the equation: a^2 + b^2 = c^2.
-
-### SMT Solver Behavior
+This program verifies whether the values of `a`, `b`, and `c` satisfy the equation: `a^2 + b^2 = c^2`.
 
 If we use bit-vector encoding, most state-of-the-art SMT solvers struggle to find a counterexample that refutes this assertion due to the large integers. However, if we use integer encoding, the solver can efficiently find a counterexample, as shown below:
 
@@ -58,6 +58,8 @@ Aborted (core dumped)
 * Bit-vector encoding makes it harder for SMT solvers to find counterexamples due to the complexity of bit-precise arithmetic at large bit-widths.
 * Integer encoding allows solvers to quickly refute the assertion by finding a simple counterexample (e.g., a = 1, b = 1, c = 2).
 * This demonstrates the impact of encoding choices on the efficiency of SMT-based verification tools.
+
+### Example 2
 
 However, let's now consider that we have this C program:
 
