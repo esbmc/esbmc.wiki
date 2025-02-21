@@ -18,7 +18,7 @@ int main() {
 
 This program verifies whether the values of `a`, `b`, and `c` satisfy the equation: `a^2 + b^2 = c^2`.
 
-If we use bit-vector encoding, most state-of-the-art SMT solvers struggle to find a counterexample that refutes this assertion due to the large integers (i.e., _BitInt(100000)). However, if we use integer encoding, the solver can efficiently find a counterexample, as shown below:
+If we use bit-vector encoding, most state-of-the-art SMT solvers struggle to find a counterexample that refutes this assertion due to the large integers (i.e., _BitInt(100000)). However, if we use integer encoding, the solver can quickly find a counterexample, as shown below:
 
 ````
 [Counterexample]
