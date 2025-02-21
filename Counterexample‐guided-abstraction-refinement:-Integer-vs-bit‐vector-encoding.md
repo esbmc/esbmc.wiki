@@ -1,4 +1,4 @@
-### Example 1
+### Example 1: Verifying the Pythagorean Theorem
 
 Consider the following C program that resembles the Pythagorean theorem in mathematics:
 
@@ -55,11 +55,13 @@ example1-test: example1-test.c:9: int main(): Assertion `(a * a) + (b * b) == (c
 Aborted (core dumped)
 ````
 
+### Key Takeaways:
+
 * Bit-vector encoding makes it harder for SMT solvers to find counterexamples due to the complexity of bit-precise arithmetic at large bit-widths.
 * Integer encoding allows solvers to quickly refute the assertion by finding a simple counterexample (e.g., a = 1, b = 1, c = 2).
 * This demonstrates the impact of encoding choices on the efficiency of SMT-based verification tools.
 
-### Example 2
+### Example 2: Handling Overflow in Integer Addition
 
 However, let's now consider that we have this C program:
 
@@ -101,7 +103,7 @@ Violated property:
 VERIFICATION FAILED
 ````
 
-The integer encoding proves that this program is safe. To consider the overflow, we must explicitly add an assertion to check for that, as follows:
+While integer encoding proves the program is safe, overflow issues require explicit checks. To prevent overflow, we must add assertion as follows:
 
 ````C
 #include <assert.h>
@@ -121,7 +123,8 @@ int main() {
 }
 ````
 
-The integer encoding now produces this counterexample:
+With the added overflow check, the integer encoding now produces a counterexample indicating an overflow:
+
 
 ````
 [Counterexample]
@@ -175,9 +178,14 @@ example3-test: example3-test.c:11: int main(): Assertion `a <= INT_MAX - b' fail
 Aborted (core dumped)
 ````
 
-## Pseudocode
+## Key Observations:
 
-We must explore a counterexample‐guided abstraction refinement as follows:
+* Bit-vector encoding can detect overflow but may require additional explicit checks to handle cases such as integer overflow.
+* The integer encoding efficiently verifies the correctness of the program once overflow checks are introduced, ensuring safe behavior.
+
+## Pseudocode for Counterexample-Guided Abstraction Refinement
+
+The following pseudocode outlines the steps involved in counterexample-guided abstraction refinement:
 
 ````
 Function VerifyProgram(c_program):
